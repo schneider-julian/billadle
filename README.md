@@ -61,8 +61,7 @@ Danach läuft der Workflow jeden Abend um 20:07 UTC: Katalog laden, Tagesplan fo
 Seite veröffentlichen. Ein Ausfall von bis zu 7 Tagen fällt den Spielern nicht auf. Falls der Shop die
 GitHub-Server blockiert: `npm run update` lokal ausführen und `site/data` pushen.
 
-**Vor dem Veröffentlichen** in `site/impressum.html` und `site/datenschutz.html` die Platzhalter
-`[NAME]`, `[STRASSE NR.]`, `[PLZ ORT]` und `[E-MAIL]` ausfüllen.
+Impressum und Kontakt stehen in `site/impressum.html` und `site/datenschutz.html`.
 
 ## Aufbau
 
