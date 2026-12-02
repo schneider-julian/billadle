@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-06",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-407681",
+    "name": "Ja! Natürlich Karotten",
+    "brand": "Ja! Natürlich",
+    "size": "1 kg",
+    "pack": "Sack",
+    "cat": "Obst & Gemüse",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-407681-0115135446-PayZynZ3-medium.jpg",
+    "url": "https://shop.billa.at/produkte/ja-natuerlich-karotten-00407681",
+    "p": "m3nu"
+  },
+  "kassa": [
+    {
+      "sku": "00-799966",
+      "name": "Frosta Gemüse Pfanne Italia Tradizionale",
+      "brand": "Frosta",
+      "size": "480 g",
+      "pack": "Beutel",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-799966-0939209223-2mhM4Rf7-medium.jpg",
+      "url": "https://shop.billa.at/produkte/frosta-gemuese-pfanne-italia-tradizionale-00799966",
+      "p": "jnpn"
+    },
+    {
+      "sku": "00-886550",
+      "name": "Lavazza Decaf (koffeinfrei) Kapseln",
+      "brand": "Lavazza",
+      "size": "174 g",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-886550-1206365702-IfFhtDq3-medium.jpg",
+      "url": "https://shop.billa.at/produkte/lavazza-decaf-koffeinfrei-kapseln-00886550",
+      "p": "8tfd"
+    },
+    {
+      "sku": "00-871279",
+      "name": "BILLA Maroni",
+      "brand": "Billa immer gut",
+      "size": "500 g",
+      "pack": "Netz",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-871279-402870391-dbzMfZST-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-maroni-00871279",
+      "p": "j24z"
+    },
+    {
+      "sku": "00-649492",
+      "name": "Cirio Passierte Tomaten",
+      "brand": "Cirio",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-649492-2100428395-FPyds4Qh-medium.jpg",
+      "url": "https://shop.billa.at/produkte/cirio-passierte-tomaten-00649492",
+      "p": "g9ip"
+    },
+    {
+      "sku": "00-414166",
+      "name": "Knorr Meisterkessel Bohnen-Speck Suppe",
+      "brand": "Knorr",
+      "size": "500 g",
+      "pack": "Dose",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-414166-740697866-X9yy4KNP-medium.jpg",
+      "url": "https://shop.billa.at/produkte/knorr-meisterkessel-bohnenspeck-suppe-00414166",
+      "p": "47j"
+    }
+  ]
+}

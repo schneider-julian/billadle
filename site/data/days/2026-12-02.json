@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-02",
+  "checked": "2026-12-02T17:17:06.094Z",
+  "classic": {
+    "sku": "00-653527",
+    "name": "Kotányi Neue Küche Blumig Würzig für Kartoffel",
+    "brand": "Kotányi",
+    "size": "1 Stk.",
+    "pack": "Brief",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-653527-2143766851-xnDQh0Bv-medium.jpg",
+    "url": "https://shop.billa.at/produkte/kotanyi-neue-kueche-blumig-wuerzig-fuer-kartoffel-00653527",
+    "p": "9bo7"
+  },
+  "kassa": [
+    {
+      "sku": "00-389033",
+      "name": "Just Taste Lila Süsskartoffel Fettucine",
+      "brand": "Just Taste",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-389033-342118306-ph_Ayc6a-medium.jpg",
+      "url": "https://shop.billa.at/produkte/just-taste-lila-suesskartoffel-fettucine-00389033",
+      "p": "e7km"
+    },
+    {
+      "sku": "00-737125",
+      "name": "Aida Cremeschnitten",
+      "brand": "Aida",
+      "size": "500 g",
+      "pack": "Karton",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-737125-0160885856-AqsWawPr-medium.jpg",
+      "url": "https://shop.billa.at/produkte/aida-cremeschnitten-00737125",
+      "p": "c7hi"
+    },
+    {
+      "sku": "00-421243",
+      "name": "Boscabana White Rum",
+      "brand": "Boscabana",
+      "size": "0,7 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-421243-1700418464-DIEjsP0Q-medium.jpg",
+      "url": "https://shop.billa.at/produkte/boscabana-white-rum-00421243",
+      "p": "9d97"
+    },
+    {
+      "sku": "00-773443",
+      "name": "BILLA Riesenmango",
+      "brand": "Billa immer gut",
+      "size": "1 Stk.",
+      "pack": "Stück",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-773443-0147417225-lusiGUeU-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-riesenmango-00773443",
+      "p": "kgiv"
+    },
+    {
+      "sku": "00-771750",
+      "name": "Clever Börekstange Spinat - Käse",
+      "brand": "CLEVER",
+      "size": "90 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-771750-0114942087-f7qXft42-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-boerekstange-spinat-kaese-00771750",
+      "p": "apmq"
+    }
+  ]
+}

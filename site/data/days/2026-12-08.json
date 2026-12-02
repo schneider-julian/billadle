@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-08",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-295323",
+    "name": "el Origen Kochbananen Chips mit Paprika",
+    "brand": "el Origen",
+    "size": "80 g",
+    "pack": "Beutel",
+    "cat": "Süßes & Salziges",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-295323-1745921005-RapoWfBQ-medium.jpg",
+    "url": "https://shop.billa.at/produkte/el-origen-kochbananen-chips-mit-paprika-00295323",
+    "p": "axun"
+  },
+  "kassa": [
+    {
+      "sku": "00-876753",
+      "name": "BILLA Snack Tomaten getrocknet",
+      "brand": "Billa immer gut",
+      "size": "150 g",
+      "pack": "Beutel",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-876753-0160163761-ahtqgOt--medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-snack-tomaten-getrocknet-00876753",
+      "p": "mcwz"
+    },
+    {
+      "sku": "00-463736",
+      "name": "BILLA Bio Schwarztee",
+      "brand": "BILLA Bio",
+      "size": "20",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-463736-1948953415-L5oUPCBz-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-bio-schwarztee-00463736",
+      "p": "i3dm"
+    },
+    {
+      "sku": "00-509055",
+      "name": "BILLA Genusswelt Entenkeule sous vide",
+      "brand": "BILLA Genusswelt",
+      "size": "440 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-509055-0146602173-hbfNUd1a-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-genusswelt-entenkeule-sous-vide-00509055",
+      "p": "28nd"
+    },
+    {
+      "sku": "00-730543",
+      "name": "Oral-B Pro Precision Clean Aufsteckbürsten",
+      "brand": "Oral-B",
+      "size": "5 Stk.",
+      "pack": "Stück",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-730543-513107553-g_qdwTat-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oralb-pro-precision-clean-aufsteckbuersten-00730543",
+      "p": "76n3"
+    },
+    {
+      "sku": "00-303199",
+      "name": "Schär Chocolate O's Glutenfrei",
+      "brand": "Schär",
+      "size": "165 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-303199-0178992148-rt5IIBbL-medium.jpg",
+      "url": "https://shop.billa.at/produkte/schaer-chocolate-os-glutenfrei-00303199",
+      "p": "doo6"
+    }
+  ]
+}

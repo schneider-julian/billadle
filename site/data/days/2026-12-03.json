@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-03",
+  "checked": "2026-12-02T17:17:06.094Z",
+  "classic": {
+    "sku": "00-559244",
+    "name": "Iglo Cremespinat Vegan",
+    "brand": "iglo",
+    "size": "450 g",
+    "pack": "Packung",
+    "cat": "Tiefkühl",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-559244-0646144823-PSeEzwX7-medium.jpg",
+    "url": "https://shop.billa.at/produkte/iglo-cremespinat-vegan-00559244",
+    "p": "ay7d"
+  },
+  "kassa": [
+    {
+      "sku": "00-774887",
+      "name": "Kotányi Gewürzzubereitung Little Italy",
+      "brand": "Kotányi",
+      "size": "1 Stk.",
+      "pack": "Dose",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-774887-0210231221-7-o6zeXB-medium.jpg",
+      "url": "https://shop.billa.at/produkte/kotanyi-gewuerzzubereitung-little-italy-00774887",
+      "p": "a2c9"
+    },
+    {
+      "sku": "00-769115",
+      "name": "Ferrero Duplo White",
+      "brand": "Ferrero",
+      "size": "182 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769115-0921098677-7xNTx81h-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ferrero-duplo-white-00769115",
+      "p": "6q9d"
+    },
+    {
+      "sku": "00-731791",
+      "name": "BI HOME Scheuermilch",
+      "brand": "BI HOME",
+      "size": "750 ml",
+      "pack": "Flasche",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-731791-1821157452-S6WH6cr--medium.jpg",
+      "url": "https://shop.billa.at/produkte/bi-home-scheuermilch-00731791",
+      "p": "90qk"
+    },
+    {
+      "sku": "00-779362",
+      "name": "FranzLeopold Kirschedelbrand",
+      "brand": "FranzLeopold",
+      "size": "0,5 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-779362-0686483121-x-yMrntW-medium.jpg",
+      "url": "https://shop.billa.at/produkte/franzleopold-kirschedelbrand-00779362",
+      "p": "5q4s"
+    },
+    {
+      "sku": "00-777139",
+      "name": "Grana Padano D.O.P",
+      "brand": "Grana Padano",
+      "size": "150 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-777139-1685477515-6boN4l5X-medium.jpg",
+      "url": "https://shop.billa.at/produkte/grana-padano-dop-00777139",
+      "p": "lp12"
+    }
+  ]
+}

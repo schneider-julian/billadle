@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-05",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-422994",
+    "name": "Airwaves Cool Cassis",
+    "brand": "Airwaves",
+    "size": "14 g",
+    "pack": "Packung",
+    "cat": "Süßes & Salziges",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-422994-1074340468-YeBQgXsJ-medium.jpg",
+    "url": "https://shop.billa.at/produkte/airwaves-cool-cassis-00422994",
+    "p": "8ys0"
+  },
+  "kassa": [
+    {
+      "sku": "00-414901",
+      "name": "BILLA Mandeln gestiftelt",
+      "brand": "Billa immer gut",
+      "size": "100 g",
+      "pack": "Beutel",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-414901-0591709724-dOnfL5TC-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-mandeln-gestiftelt-00414901",
+      "p": "6jzl"
+    },
+    {
+      "sku": "00-22555",
+      "name": "Eskimo Cremissimo Pistazie-Vanille-Nougat",
+      "brand": "Eskimo",
+      "size": "1000 ml",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-22555-01242202324-s16y_K95-medium.jpg",
+      "url": "https://shop.billa.at/produkte/eskimo-cremissimo-pistazievanillenougat-0022555",
+      "p": "d5q7"
+    },
+    {
+      "sku": "00-335834",
+      "name": "Freixenet Carta Nevada",
+      "brand": "Freixenet",
+      "size": "0,75 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-335834-0676815963-bB5E0yhZ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/freixenet-carta-nevada-00335834",
+      "p": "cw94"
+    },
+    {
+      "sku": "00-655232",
+      "name": "Clever Joghurt Kaffee",
+      "brand": "CLEVER",
+      "size": "180 g",
+      "pack": "Becher",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-655232-2038833835-yZED3wrU-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-joghurt-kaffee-00655232",
+      "p": "ktss"
+    },
+    {
+      "sku": "00-752216",
+      "name": "Casali Kinderfläschchen",
+      "brand": "Casali",
+      "size": "210 g",
+      "pack": "Packung",
+      "cat": "Saisonales",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-752216-435595052-6cphSFn8-medium.jpg",
+      "url": "https://shop.billa.at/produkte/casali-kinderflaeschchen-00752216",
+      "p": "iobj"
+    }
+  ]
+}

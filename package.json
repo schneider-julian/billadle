@@ -1,0 +1,17 @@
+{
+  "name": "billadle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Billadle – das tägliche Preis-Ratespiel mit Produkten aus dem BILLA Online-Shop (inoffizielles Fanprojekt)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "update:dry": "node scripts/update.mjs --dry-run",
+    "update:cache": "node scripts/update.mjs --cache",
+    "test": "node --test test/*.test.mjs",
+    "serve": "node scripts/serve.mjs 5190"
+  }
+}

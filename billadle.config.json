@@ -1,0 +1,12 @@
+{
+  "launchDate": "2026-12-02",
+  "timeZone": "Europe/Vienna",
+  "bufferDays": 7,
+  "freezeDays": 2,
+  "minPriceCents": 49,
+  "maxPriceCents": 6000,
+  "skipCrawlCategories": ["neu-im-online-shop", "treuepromotion"],
+  "blockedCategories": [],
+  "requestDelayMs": 400,
+  "minCatalogSize": 3000
+}

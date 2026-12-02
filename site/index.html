@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de-AT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Billadle – Das tägliche Preis-Ratespiel</title>
+    <meta
+      name="description"
+      content="Was kostet das bei BILLA? Errate jeden Tag die Preise echter Produkte. Klassik: 1 Produkt, 6 Versuche. Kassa: 5 Produkte, je 1 Versuch. Inoffizielles Fanprojekt."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#e8e4da" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Billadle – Das tägliche Preis-Ratespiel" />
+    <meta property="og:description" content="Was kostet das bei BILLA? Jeden Tag neue Produkte zum Preisraten." />
+    <meta property="og:locale" content="de_AT" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbar-group">
+          <button class="icon-btn" id="btn-help" type="button" aria-label="Spielanleitung">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" />
+              <path d="M9.4 9.3a2.7 2.7 0 0 1 5.2 1c0 1.8-2.6 2.4-2.6 4" />
+              <path d="M12 17.6h.01" />
+            </svg>
+          </button>
+          <button class="icon-btn" id="btn-sound" type="button" aria-label="Ton" aria-pressed="true">
+            <svg class="snd-on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z" />
+              <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+            </svg>
+            <svg class="snd-off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z" />
+              <path d="M16 9.5l5 5M21 9.5l-5 5" />
+            </svg>
+          </button>
+        </div>
+        <div class="brand">
+          <h1 class="wordmark">BILLADLE</h1>
+          <p class="tagline">Das tägliche Preis-Ratespiel</p>
+        </div>
+        <div class="topbar-group topbar-group--end">
+          <button class="icon-btn" id="btn-stats" type="button" aria-label="Statistik">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 20V12M12 20V5M19 20v-9" />
+            </svg>
+          </button>
+          <button class="icon-btn" id="btn-archive" type="button" aria-label="Archiv">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="5" width="16" height="15" rx="2" />
+              <path d="M4 10h16M9 3v4M15 3v4" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="modes" role="tablist" aria-label="Spielmodus" data-mode="klassik">
+        <span class="modes-indicator" aria-hidden="true"></span>
+        <button class="mode" role="tab" id="tab-klassik" data-mode="klassik" type="button" aria-selected="true" aria-controls="view">
+          Klassik <span class="mode-sub">1×6</span><span class="mode-badge" aria-hidden="true"></span>
+        </button>
+        <button class="mode" role="tab" id="tab-kassa" data-mode="kassa" type="button" aria-selected="false" aria-controls="view">
+          Kassa <span class="mode-sub">5×1</span><span class="mode-badge" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="archive-banner" id="archive-banner" hidden>
+        <span id="archive-banner-text"></span>
+        <button class="link-btn" id="btn-back-today" type="button">Zu heute</button>
+      </div>
+
+      <main class="receipt-wrap">
+        <section class="receipt" id="view" role="tabpanel" aria-label="Spiel">
+          <p class="loading">Bon wird gedruckt …</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Billadle ist ein inoffizielles Fanprojekt und steht in keiner Verbindung zur BILLA AG oder zur REWE Group.
+          Produktnamen, Bilder und Preise stammen aus dem öffentlichen BILLA Online-Shop – alle Angaben ohne Gewähr.
+        </p>
+        <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+      </footer>
+    </div>
+
+    <dialog class="sheet" id="dlg-help" aria-labelledby="dlg-help-title"></dialog>
+    <dialog class="sheet" id="dlg-stats" aria-labelledby="dlg-stats-title"></dialog>
+    <dialog class="sheet" id="dlg-archive" aria-labelledby="dlg-archive-title"></dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="sr-only" id="sr" aria-live="polite"></div>
+    <noscript><p class="noscript">Billadle braucht JavaScript.</p></noscript>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-04",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-716308",
+    "name": "Free Haferflocken",
+    "brand": "Free",
+    "size": "500 g",
+    "pack": "Beutel",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-716308-2004285816-Bc34_QUz-medium.jpg",
+    "url": "https://shop.billa.at/produkte/free-haferflocken-00716308",
+    "p": "xqg"
+  },
+  "kassa": [
+    {
+      "sku": "00-749010",
+      "name": "Argeta Meatless Huhn Pikant",
+      "brand": "Argeta",
+      "size": "95 g",
+      "pack": "Dose",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-749010-401931285-JiDAvP6O-medium.jpg",
+      "url": "https://shop.billa.at/produkte/argeta-meatless-huhn-pikant-00749010",
+      "p": "ct6e"
+    },
+    {
+      "sku": "00-748586",
+      "name": "BILLA Haselnuss Waffelröllchen",
+      "brand": "Billa immer gut",
+      "size": "200 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-748586-014306294-WnWMJBE1-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-haselnuss-waffelroellchen-00748586",
+      "p": "axr5"
+    },
+    {
+      "sku": "00-902135",
+      "name": "Eskimo Cremissimo Crema",
+      "brand": "Eskimo",
+      "size": "900 ml",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-902135-760343199-cYLQTh-m-medium.jpg",
+      "url": "https://shop.billa.at/produkte/eskimo-cremissimo-crema-00902135",
+      "p": "ckdz"
+    },
+    {
+      "sku": "00-409675",
+      "name": "Ölz Rosinenzopf",
+      "brand": "Ölz",
+      "size": "600 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-409675-57715837-giC-KL7L-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oelz-rosinenzopf-00409675",
+      "p": "e712"
+    },
+    {
+      "sku": "00-902986",
+      "name": "Ben's Original Sauce Süß-Sauer mit extra Ananas",
+      "brand": "Ben's Original",
+      "size": "400 g",
+      "pack": "Glas",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-902986-1725695333-5Wd77B3u-medium.jpg",
+      "url": "https://shop.billa.at/produkte/bens-original-sauce-suesssauer-mit-extra-ananas-00902986",
+      "p": "crwl"
+    }
+  ]
+}

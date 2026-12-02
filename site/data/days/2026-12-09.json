@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-09",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-469247",
+    "name": "Dr. Oetker Götterspeise Waldmeister Geschmack",
+    "brand": "Dr. Oetker",
+    "size": "150 g",
+    "pack": "Becher",
+    "cat": "Kühlwaren",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-469247-810992876-d_UxOvi6-medium.jpg",
+    "url": "https://shop.billa.at/produkte/dr-oetker-goetterspeise-waldmeister-geschmack-00469247",
+    "p": "jxes"
+  },
+  "kassa": [
+    {
+      "sku": "00-887224",
+      "name": "BILLA Crunchy Corn",
+      "brand": "Billa immer gut",
+      "size": "100 g",
+      "pack": "Beutel",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-887224-1801204206-dUrc9S4F-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-crunchy-corn-00887224",
+      "p": "en2v"
+    },
+    {
+      "sku": "00-757672",
+      "name": "International Collection Traubenkernöl",
+      "brand": "International Collection",
+      "size": "250 ml",
+      "pack": "Flasche",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-757672-0473594708-Y8eaB6Ac-medium.jpg",
+      "url": "https://shop.billa.at/produkte/international-collection-traubenkernoel-00757672",
+      "p": "23kw"
+    },
+    {
+      "sku": "00-769905",
+      "name": "Johannisbrunnen Mild",
+      "brand": "Johannisbrunnen",
+      "size": "1,5 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769905-469728970-K_9mudNN-medium.jpg",
+      "url": "https://shop.billa.at/produkte/johannisbrunnen-mild-00769905",
+      "pfand": 25,
+      "p": "hrvm"
+    },
+    {
+      "sku": "00-390181",
+      "name": "Mediterrane Feinkostplatte",
+      "brand": "",
+      "size": "1 Stk.",
+      "pack": "",
+      "cat": "Platten, Brötchen & Co.",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-390181-2044165896-JLeE6PxO-medium.jpg",
+      "url": "https://shop.billa.at/produkte/mediterrane-feinkostplatte-00390181",
+      "p": "doel"
+    },
+    {
+      "sku": "00-324938",
+      "name": "Heindl Patience Bäckerei Ungetunkt",
+      "brand": "Heindl",
+      "size": "115 g",
+      "pack": "Packung",
+      "cat": "Saisonales",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-324938-0167001951-y-HFeN7o-medium.jpg",
+      "url": "https://shop.billa.at/produkte/heindl-patience-baeckerei-ungetunkt-00324938",
+      "p": "dnah"
+    }
+  ]
+}

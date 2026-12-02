@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-07",
+  "checked": "2026-12-02T17:18:09.722Z",
+  "classic": {
+    "sku": "00-891371",
+    "name": "Just Food Trinkmahlzeit Choco",
+    "brand": "Just Food",
+    "size": "500 ml",
+    "pack": "Flasche",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-891371-2007677131-LgcQZlq9-medium.jpg",
+    "url": "https://shop.billa.at/produkte/just-food-trinkmahlzeit-choco-00891371",
+    "p": "baz5"
+  },
+  "kassa": [
+    {
+      "sku": "00-14751",
+      "name": "Benco Power Plus Kakao",
+      "brand": "Benco",
+      "size": "1 kg",
+      "pack": "Stück",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-14751-0970837662-FP87f0tX-medium.jpg",
+      "url": "https://shop.billa.at/produkte/benco-power-plus-kakao-0014751",
+      "p": "7abi"
+    },
+    {
+      "sku": "00-830737",
+      "name": "Egger Sportgummi Family Box",
+      "brand": "Egger",
+      "size": "500 g",
+      "pack": "Dose",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-830737-043404720-V221511c-medium.jpg",
+      "url": "https://shop.billa.at/produkte/egger-sportgummi-family-box-00830737",
+      "p": "l3ha"
+    },
+    {
+      "sku": "00-280556",
+      "name": "Ölz Apfelstrudel",
+      "brand": "Ölz",
+      "size": "250 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-280556-0138525840-drTsxwv4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oelz-apfelstrudel-00280556",
+      "p": "ji24"
+    },
+    {
+      "sku": "00-713162",
+      "name": "bi good Pflegedusche Birke & Heidelbeere",
+      "brand": "bi good",
+      "size": "500 ml",
+      "pack": "Flasche",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-713162-509753337-fY3iX8fs-medium.jpg",
+      "url": "https://shop.billa.at/produkte/bi-good-pflegedusche-birke-und-heidelbeere-00713162",
+      "p": "6hc6"
+    },
+    {
+      "sku": "00-439138",
+      "name": "Küfferle Schirmchen Gestreift 12er",
+      "brand": "Küfferle",
+      "size": "162 g",
+      "pack": "Packung",
+      "cat": "Saisonales",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-439138-0203537154-gZK7VDs4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/kuefferle-schirmchen-gestreift-12er-00439138",
+      "p": "krwa"
+    }
+  ]
+}
