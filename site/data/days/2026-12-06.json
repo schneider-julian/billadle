@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-06",
-  "checked": "2026-12-02T18:04:34.544Z",
+  "checked": "2026-12-03T20:31:57.157Z",
   "classic": {
     "sku": "00-407681",
     "name": "Ja! Natürlich Karotten",
@@ -39,7 +39,7 @@
     {
       "sku": "00-871279",
       "name": "BILLA Maroni",
-      "brand": "BILLA immer gut",
+      "brand": "Billa immer gut",
       "size": "500 g",
       "pack": "Netz",
       "cat": "Obst & Gemüse",
@@ -59,15 +59,15 @@
       "p": "g9ip"
     },
     {
-      "sku": "00-414166",
-      "name": "Knorr Meisterkessel Bohnen-Speck Suppe",
-      "brand": "Knorr",
-      "size": "500 g",
-      "pack": "Dose",
-      "cat": "Schnelle Küche",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-414166-740697866-X9yy4KNP-medium.jpg",
-      "url": "https://shop.billa.at/produkte/knorr-meisterkessel-bohnenspeck-suppe-00414166",
-      "p": "47j"
+      "sku": "00-593077",
+      "name": "Pesendorfer Corn Salz",
+      "brand": "Pesendorfer",
+      "size": "180 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-593077-0415598453-VDkDtIho-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pesendorfer-corn-salz-00593077",
+      "p": "4rdm"
     }
   ]
 }

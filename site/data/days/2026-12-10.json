@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-10",
+  "checked": "2026-12-03T20:31:57.157Z",
+  "classic": {
+    "sku": "00-442966",
+    "name": "BILLA Bio Dinkel Backerbsen",
+    "brand": "BILLA Bio",
+    "size": "125 g",
+    "pack": "Beutel",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-442966-0101355077-iGsxwdvj-medium.jpg",
+    "url": "https://shop.billa.at/produkte/billa-bio-dinkel-backerbsen-00442966",
+    "p": "bgl5"
+  },
+  "kassa": [
+    {
+      "sku": "00-783751",
+      "name": "Clever Slipeinlage Extra Large",
+      "brand": "CLEVER",
+      "size": "26 Stk.",
+      "pack": "Paket",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-783751-0125320678-1dPOq5fO-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-slipeinlage-extra-large-00783751",
+      "p": "gar"
+    },
+    {
+      "sku": "00-438850",
+      "name": "Kotányi Koriander Gemahlen",
+      "brand": "Kotányi",
+      "size": "1 Stk.",
+      "pack": "Brief",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-438850-0214121922-zq3euJED-medium.jpg",
+      "url": "https://shop.billa.at/produkte/kotanyi-koriander-gemahlen-00438850",
+      "p": "5ova"
+    },
+    {
+      "sku": "00-427686",
+      "name": "Pleno Tempranillo Navarra",
+      "brand": "Pleno",
+      "size": "0,75 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-427686-1859353608-n0Sh_ljM-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pleno-tempranillo-navarra-00427686",
+      "p": "aphf"
+    },
+    {
+      "sku": "00-903858",
+      "name": "Omis Schmankerl Kaspressknödel",
+      "brand": "Omis",
+      "size": "360 g",
+      "pack": "Packung",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-903858-0137733178-QJYRu2Co-medium.jpg",
+      "url": "https://shop.billa.at/produkte/omis-schmankerl-kaspressknoedel-00903858",
+      "p": "d0gh"
+    },
+    {
+      "sku": "00-783445",
+      "name": "Coppenrath & Wiese Benjamin Blümchen Torte",
+      "brand": "Coppenrath & Wiese",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-783445-0118978369-RbVox4o4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/coppenrath-und-wiese-benjamin-bluemchen-torte-00783445",
+      "p": "5qj9"
+    }
+  ]
+}
