@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "checked": "2026-12-05T02:23:54.351Z",
+  "classic": {
+    "sku": "00-301103",
+    "name": "Darbo Sirup Sizilianische Zitrone",
+    "brand": "Darbo",
+    "size": "0,5 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-301103-0215791305-ZAwKl7_T-medium.jpg",
+    "url": "https://shop.billa.at/produkte/darbo-sirup-sizilianische-zitrone-00301103",
+    "p": "b68s"
+  },
+  "kassa": [
+    {
+      "sku": "00-576817",
+      "name": "Orbit Refreshers Tropical Bottle",
+      "brand": "Orbit",
+      "size": "67 g",
+      "pack": "Stück",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-576817-1251638475-MfGhwO-O-medium.jpg",
+      "url": "https://shop.billa.at/produkte/orbit-refreshers-tropical-bottle-00576817",
+      "p": "41f2"
+    },
+    {
+      "sku": "00-874766",
+      "name": "BILLA Eistee Zitrone",
+      "brand": "BILLA",
+      "size": "0,33 l",
+      "pack": "Dose",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-874766-1687719256-j-K6Zhld-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-eistee-zitrone-00874766",
+      "pfand": 25,
+      "p": "92u0"
+    },
+    {
+      "sku": "00-306542",
+      "name": "Iglo Scholle paniert",
+      "brand": "Iglo",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-306542-630300689-NEFFic0J-medium.jpg",
+      "url": "https://shop.billa.at/produkte/iglo-scholle-paniert-00306542",
+      "p": "d42e"
+    },
+    {
+      "sku": "00-412449",
+      "name": "SalzburgMilch Premium Alpenmilch länger haltbar 3,5%",
+      "brand": "SalzburgMilch",
+      "size": "0,5 l",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-412449-2144725191-URSScGOh-medium.jpg",
+      "url": "https://shop.billa.at/produkte/salzburgmilch-premium-alpenmilch-laenger-haltbar-35-00412449",
+      "p": "impu"
+    },
+    {
+      "sku": "00-872176",
+      "name": "Namdong Chicken Jjigae K-Noodles Cup",
+      "brand": "Namdong",
+      "size": "84 g",
+      "pack": "Becher",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-872176-0635931371-u1T_1X6Q-medium.jpg",
+      "url": "https://shop.billa.at/produkte/namdong-chicken-jjigae-knoodles-cup-00872176",
+      "p": "ca29"
+    }
+  ]
+}

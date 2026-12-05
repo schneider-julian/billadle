@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-11",
+  "checked": "2026-12-05T02:23:54.351Z",
+  "classic": {
+    "sku": "00-827690",
+    "name": "Ja! Natürlich Butter",
+    "brand": "JA! Natürlich",
+    "size": "250 g",
+    "pack": "Packung",
+    "cat": "Kühlwaren",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-827690-1842658773-qjDoGVcE-medium.jpg",
+    "url": "https://shop.billa.at/produkte/ja-natuerlich-butter-00827690",
+    "p": "8ti9"
+  },
+  "kassa": [
+    {
+      "sku": "00-774605",
+      "name": "Blue Star Beckensteine Blau Aktiv Blütenfrische",
+      "brand": "Blue Star",
+      "size": "4 Stk.",
+      "pack": "Packung",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-774605-0170780104-L1WfpXk5-medium.jpg",
+      "url": "https://shop.billa.at/produkte/blue-star-beckensteine-blau-aktiv-bluetenfrische-00774605",
+      "p": "gtwk"
+    },
+    {
+      "sku": "00-600683",
+      "name": "Mautner Markhof Walnussessig mit Apfelnote",
+      "brand": "Mautner Markhof",
+      "size": "0,5 l",
+      "pack": "Stück",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-600683-831124427-FN9bxfSJ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/mautner-markhof-walnussessig-mit-apfelnote-00600683",
+      "p": "3a3e"
+    },
+    {
+      "sku": "00-774952",
+      "name": "Coca Cola Cherry",
+      "brand": "Coca Cola",
+      "size": "0,33 l",
+      "pack": "Dose",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-774952-0100334313-L1KUwyq_-medium.jpg",
+      "url": "https://shop.billa.at/produkte/coca-cola-cherry-00774952",
+      "pfand": 25,
+      "p": "ikxr"
+    },
+    {
+      "sku": "00-879642",
+      "name": "SanLucar Trauben weiß kernlos",
+      "brand": "SanLucar",
+      "size": "600 g",
+      "pack": "Packung",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-879642-1977381188-FI2WQQUZ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/sanlucar-trauben-weiss-kernlos-00879642",
+      "p": "csfh"
+    },
+    {
+      "sku": "00-40256",
+      "name": "Elfin Riesengarnelen in Knoblauch",
+      "brand": "Elfin",
+      "size": "240 g",
+      "pack": "Becher",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-40256-0363244088-K9NZqEDQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/elfin-riesengarnelen-in-knoblauch-0040256",
+      "p": "tew"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-07",
-  "checked": "2026-12-03T20:31:57.157Z",
+  "checked": "2026-12-05T02:23:54.351Z",
   "classic": {
     "sku": "00-891371",
     "name": "Just Food Trinkmahlzeit Choco",
@@ -59,15 +59,15 @@
       "p": "6hc6"
     },
     {
-      "sku": "00-439138",
-      "name": "Küfferle Schirmchen Gestreift 12er",
-      "brand": "Küfferle",
-      "size": "162 g",
-      "pack": "Packung",
-      "cat": "Saisonales",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-439138-0203537154-gZK7VDs4-medium.jpg",
-      "url": "https://shop.billa.at/produkte/kuefferle-schirmchen-gestreift-12er-00439138",
-      "p": "krwa"
+      "sku": "00-743953",
+      "name": "BILLA Ziegenmilchjoghurt",
+      "brand": "Billa immer gut",
+      "size": "180 g",
+      "pack": "Becher",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-743953-1400254705-E1cSaHYk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-ziegenmilchjoghurt-00743953",
+      "p": "c7y"
     }
   ]
 }
