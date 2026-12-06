@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-13",
+  "checked": "2026-12-06T01:37:39.833Z",
+  "classic": {
+    "sku": "00-756641",
+    "name": "Butter-Apfeltasche 2er",
+    "brand": "",
+    "size": "2 Stk.",
+    "pack": "Stück",
+    "cat": "Brot & Gebäck",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-756641-225540315-_Swk0H3y-medium.jpg",
+    "url": "https://shop.billa.at/produkte/butterapfeltasche-2er-00756641",
+    "p": "99lp"
+  },
+  "kassa": [
+    {
+      "sku": "00-527022",
+      "name": "Knorr Cup a Soup Tomatensuppe",
+      "brand": "Knorr",
+      "size": "57 g",
+      "pack": "Box",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-527022-0189285655-JSA1IEjo-medium.jpg",
+      "url": "https://shop.billa.at/produkte/knorr-cup-a-soup-tomatensuppe-00527022",
+      "p": "lmi1"
+    },
+    {
+      "sku": "00-468650",
+      "name": "Felix Pesto alla Genovese",
+      "brand": "Felix",
+      "size": "190 g",
+      "pack": "Stück",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-468650-0145073714-3la4O4n0-medium.jpg",
+      "url": "https://shop.billa.at/produkte/felix-pesto-alla-genovese-00468650",
+      "p": "calk"
+    },
+    {
+      "sku": "00-468065",
+      "name": "Skoff Welschriesling DAC",
+      "brand": "Skoff",
+      "size": "0,75 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-468065-2089953211-UFRWvcYQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/skoff-welschriesling-dac-00468065",
+      "p": "cws2"
+    },
+    {
+      "sku": "00-279869",
+      "name": "Milupa Milumil 2 Folgemilch Precinutri+",
+      "brand": "Milupa",
+      "size": "800 g",
+      "pack": "Stück",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-279869-0746820924-F8UeN9BD-medium.png",
+      "url": "https://shop.billa.at/produkte/milupa-milumil-2-folgemilch-precinutri-00279869",
+      "p": "l0aw"
+    },
+    {
+      "sku": "00-626070",
+      "name": "Philadelphia Balance Kräuter",
+      "brand": "Philadelphia",
+      "size": "175 g",
+      "pack": "Becher",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-626070-1639180377-zAPw6T4L-medium.jpg",
+      "url": "https://shop.billa.at/produkte/philadelphia-balance-kraeuter-00626070",
+      "p": "7l7w"
+    }
+  ]
+}
