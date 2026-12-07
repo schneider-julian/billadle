@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "checked": "2026-12-07T01:50:12.999Z",
+  "classic": {
+    "sku": "00-832791",
+    "name": "Felix Erdäpfelgulasch",
+    "brand": "Felix",
+    "size": "800 g",
+    "pack": "Dose",
+    "cat": "Schnelle Küche",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-832791-1507800036-I3XR8GcW-medium.jpg",
+    "url": "https://shop.billa.at/produkte/felix-erdaepfelgulasch-00832791",
+    "p": "g2c4"
+  },
+  "kassa": [
+    {
+      "sku": "00-719244",
+      "name": "Just Spices Pommes Gewürzsalz",
+      "brand": "Just Spices",
+      "size": "85 g",
+      "pack": "Dose",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-719244-0183032736-0nKsLU5o-medium.jpg",
+      "url": "https://shop.billa.at/produkte/just-spices-pommes-gewuerzsalz-00719244",
+      "p": "6u7f"
+    },
+    {
+      "sku": "00-872233",
+      "name": "Complete Organics Smoky Jalapeno Kraut",
+      "brand": "Complete Organics",
+      "size": "240 g",
+      "pack": "Glas",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-872233-460725906-DuTf6EGn-medium.jpg",
+      "url": "https://shop.billa.at/produkte/complete-organics-smoky-jalapeno-kraut-00872233",
+      "p": "6cpb"
+    },
+    {
+      "sku": "00-754819",
+      "name": "Lindt Weihnachtsmann Waffel & Zimt",
+      "brand": "Lindt",
+      "size": "125 g",
+      "pack": "Stück",
+      "cat": "Saisonales",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-754819-620986787-UIaCTSz_-medium.jpg",
+      "url": "https://shop.billa.at/produkte/lindt-weihnachtsmann-waffel-und-zimt-00754819",
+      "p": "d65c"
+    },
+    {
+      "sku": "00-686842",
+      "name": "Ja! Natürlich Kantwurst",
+      "brand": "JA! Natürlich",
+      "size": "80 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-686842-292072538-6OWN9L1B-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-kantwurst-00686842",
+      "p": "k16w"
+    },
+    {
+      "sku": "00-761806",
+      "name": "Iglo Hühner Nuggets Vorteilspackung",
+      "brand": "Iglo",
+      "size": "625 g",
+      "pack": "Beutel",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-761806-0129320912-xmQ5n-M7-medium.jpg",
+      "url": "https://shop.billa.at/produkte/iglo-huehner-nuggets-vorteilspackung-00761806",
+      "p": "ht2a"
+    }
+  ]
+}
