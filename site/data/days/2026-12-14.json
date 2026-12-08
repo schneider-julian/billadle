@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-14",
-  "checked": "2026-12-07T01:50:12.999Z",
+  "checked": "2026-12-08T06:44:02.487Z",
   "classic": {
     "sku": "00-832791",
     "name": "Felix Erdäpfelgulasch",
@@ -50,7 +50,7 @@
     {
       "sku": "00-686842",
       "name": "Ja! Natürlich Kantwurst",
-      "brand": "JA! Natürlich",
+      "brand": "Ja! Natürlich",
       "size": "80 g",
       "pack": "Packung",
       "cat": "Fleisch, Wurst & Fisch",
@@ -61,7 +61,7 @@
     {
       "sku": "00-761806",
       "name": "Iglo Hühner Nuggets Vorteilspackung",
-      "brand": "Iglo",
+      "brand": "iglo",
       "size": "625 g",
       "pack": "Beutel",
       "cat": "Tiefkühl",

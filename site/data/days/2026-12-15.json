@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "checked": "2026-12-08T06:44:02.487Z",
+  "classic": {
+    "sku": "00-316402",
+    "name": "Mehrkornweckerl",
+    "brand": "",
+    "size": "75 g",
+    "pack": "Stück",
+    "cat": "Brot & Gebäck",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-316402-0104493298-iVhU3A8y-medium.jpg",
+    "url": "https://shop.billa.at/produkte/mehrkornweckerl-00316402",
+    "p": "5lgy"
+  },
+  "kassa": [
+    {
+      "sku": "00-967938",
+      "name": "Shan Shi Reisnudeln",
+      "brand": "Shan Shi",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-967938-438246420-j0ISu1jw-medium.jpg",
+      "url": "https://shop.billa.at/produkte/shan-shi-reisnudeln-00967938",
+      "p": "a48v"
+    },
+    {
+      "sku": "00-511843",
+      "name": "Wöber Weinviertel DAC Nussberg",
+      "brand": "Wöber",
+      "size": "0,75 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-511843-1689014413-bOOnYr4S-medium.jpg",
+      "url": "https://shop.billa.at/produkte/woeber-weinviertel-dac-nussberg-00511843",
+      "p": "md4b"
+    },
+    {
+      "sku": "00-254037",
+      "name": "Perfect Fit Indoor 1+ 4er",
+      "brand": "Perfect Fit",
+      "size": "340 g",
+      "pack": "Packung",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-254037-1969876069-vzf0-XS_-medium.jpg",
+      "url": "https://shop.billa.at/produkte/perfect-fit-indoor-1-4er-00254037",
+      "p": "85p6"
+    },
+    {
+      "sku": "00-743059",
+      "name": "BILLA Mini Mozzarella",
+      "brand": "Billa immer gut",
+      "size": "125 g",
+      "pack": "Becher",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-743059-976534272-xzXKyo9D-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-mini-mozzarella-00743059",
+      "p": "t9b"
+    },
+    {
+      "sku": "00-880894",
+      "name": "Freda High Protein Pizza Margherita",
+      "brand": "Freda",
+      "size": "425 g",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-880894-0689628998-H2b-FVuS-medium.jpg",
+      "url": "https://shop.billa.at/produkte/freda-high-protein-pizza-margherita-00880894",
+      "p": "lc2m"
+    }
+  ]
+}
