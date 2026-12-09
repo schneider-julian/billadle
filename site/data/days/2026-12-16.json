@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "checked": "2026-12-09T04:42:17.228Z",
+  "classic": {
+    "sku": "00-716916",
+    "name": "Heura Backhendl",
+    "brand": "Heura",
+    "size": "220 g",
+    "pack": "Packung",
+    "cat": "Fleisch, Wurst & Fisch",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-716916-0163337895-tXKCRk5w-medium.jpg",
+    "url": "https://shop.billa.at/produkte/heura-backhendl-00716916",
+    "p": "lx0m"
+  },
+  "kassa": [
+    {
+      "sku": "00-443732",
+      "name": "BILLA Bio Eissalat",
+      "brand": "BILLA Bio",
+      "size": "1 Stk.",
+      "pack": "Stück",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-443732-0241593580-PQQ5ziMz-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-bio-eissalat-00443732",
+      "p": "jzrl"
+    },
+    {
+      "sku": "00-769599",
+      "name": "Vöslauer Zitrone",
+      "brand": "Vöslauer",
+      "size": "1 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769599-291037128-YLf1uY8--medium.jpg",
+      "url": "https://shop.billa.at/produkte/voeslauer-zitrone-00769599",
+      "pfand": 25,
+      "p": "lp5x"
+    },
+    {
+      "sku": "00-770619",
+      "name": "Pampers Windeln Baby Dry Gr.4",
+      "brand": "Pampers",
+      "size": "30 Stk.",
+      "pack": "Packung",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-770619-1168099571-sjdNOoBl-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pampers-windeln-baby-dry-gr4-00770619",
+      "p": "gcjq"
+    },
+    {
+      "sku": "00-764448",
+      "name": "Biozentrale BioKids Tomatensauce",
+      "brand": "Biozentrale",
+      "size": "350 g",
+      "pack": "Karton",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-764448-0151815191-ACgVMuo1-medium.jpg",
+      "url": "https://shop.billa.at/produkte/biozentrale-biokids-tomatensauce-00764448",
+      "p": "dfnb"
+    },
+    {
+      "sku": "00-705777",
+      "name": "Hofstädter Frankfurter Fair zum Tier",
+      "brand": "Hofstädter",
+      "size": "240 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-705777-1868149391-kow7HP-L-medium.jpg",
+      "url": "https://shop.billa.at/produkte/hofstaedter-frankfurter-fair-zum-tier-00705777",
+      "p": "cuep"
+    }
+  ]
+}
