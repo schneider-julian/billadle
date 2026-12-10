@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "checked": "2026-12-10T08:48:55.932Z",
+  "classic": {
+    "sku": "00-844076",
+    "name": "Sourz Red Berry",
+    "brand": "Sourz",
+    "size": "0,7 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-844076-0195164527-11PGSlpB-medium.jpg",
+    "url": "https://shop.billa.at/produkte/sourz-red-berry-00844076",
+    "p": "22fa"
+  },
+  "kassa": [
+    {
+      "sku": "00-810044",
+      "name": "Weinmanufaktur Krems Riesling",
+      "brand": "Winzer Krems",
+      "size": "0,75 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-810044-0122437488-kWHZmO3S-medium.jpg",
+      "url": "https://shop.billa.at/produkte/weinmanufaktur-krems-riesling-00810044",
+      "p": "e44k"
+    },
+    {
+      "sku": "00-960464",
+      "name": "Hutesa Oliven Grün mit Paprikapaste",
+      "brand": "Hutesa",
+      "size": "140 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-960464-0176105124-eaf9Ihcn-medium.jpg",
+      "url": "https://shop.billa.at/produkte/hutesa-oliven-gruen-mit-paprikapaste-00960464",
+      "p": "gi54"
+    },
+    {
+      "sku": "00-620700",
+      "name": "Fol Epi Extra fines Classic",
+      "brand": "Fol Epi",
+      "size": "100 g",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-620700-73100548-ACN3ObhM-medium.jpg",
+      "url": "https://shop.billa.at/produkte/fol-epi-extra-fines-classic-00620700",
+      "p": "do32"
+    },
+    {
+      "sku": "00-887169",
+      "name": "Schär Mehrkorn Landbrot",
+      "brand": "Schär",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-887169-0896136538-cSYGRhcW-medium.jpg",
+      "url": "https://shop.billa.at/produkte/schaer-mehrkorn-landbrot-00887169",
+      "p": "bd01"
+    },
+    {
+      "sku": "00-747940",
+      "name": "BILLA Bio Kichererbseneintopf",
+      "brand": "BILLA Bio",
+      "size": "400 g",
+      "pack": "Dose",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-747940-0510820116-Oq8ATl5s-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-bio-kichererbseneintopf-00747940",
+      "p": "hntg"
+    }
+  ]
+}

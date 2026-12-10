@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-12",
-  "checked": "2026-12-09T04:42:17.228Z",
+  "checked": "2026-12-10T08:48:55.932Z",
   "classic": {
     "sku": "00-301103",
     "name": "Darbo Sirup Sizilianische Zitrone",
@@ -38,15 +38,15 @@
       "p": "92u0"
     },
     {
-      "sku": "00-306542",
-      "name": "Iglo Scholle paniert",
-      "brand": "iglo",
-      "size": "250 g",
+      "sku": "00-904304",
+      "name": "Küfferle Glückskäfer",
+      "brand": "Küfferle",
+      "size": "114 g",
       "pack": "Packung",
-      "cat": "Tiefkühl",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-306542-630300689-NEFFic0J-medium.jpg",
-      "url": "https://shop.billa.at/produkte/iglo-scholle-paniert-00306542",
-      "p": "d42e"
+      "cat": "Saisonales",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-904304-1978344136-CWAJAW2Q-medium.jpg",
+      "url": "https://shop.billa.at/produkte/kuefferle-glueckskaefer-00904304",
+      "p": "4kq4"
     },
     {
       "sku": "00-412449",
