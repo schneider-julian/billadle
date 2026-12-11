@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "checked": "2026-12-11T10:08:09.679Z",
+  "classic": {
+    "sku": "00-422912",
+    "name": "Clever Debreziner",
+    "brand": "CLEVER",
+    "size": "360 g",
+    "pack": "Packung",
+    "cat": "Fleisch, Wurst & Fisch",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-422912-0556743860-eEHhmX4m-medium.jpg",
+    "url": "https://shop.billa.at/produkte/clever-debreziner-00422912",
+    "p": "6uzs"
+  },
+  "kassa": [
+    {
+      "sku": "00-775383",
+      "name": "Barilla Pesto Pomodori Secchi",
+      "brand": "Barilla",
+      "size": "200 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-775383-0697608345-ITmBhIrz-medium.jpg",
+      "url": "https://shop.billa.at/produkte/barilla-pesto-pomodori-secchi-00775383",
+      "p": "8vsv"
+    },
+    {
+      "sku": "00-885480",
+      "name": "Red Bull",
+      "brand": "Red Bull",
+      "size": "0,473 l",
+      "pack": "Dose",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-885480-0165165081-q3BtA-lB-medium.jpg",
+      "url": "https://shop.billa.at/produkte/red-bull-00885480",
+      "pfand": 25,
+      "p": "1g7f"
+    },
+    {
+      "sku": "00-598393",
+      "name": "Alma Dorfkäse",
+      "brand": "Alma",
+      "size": "180 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-598393-0194240221-yi9qDx4C-medium.jpg",
+      "url": "https://shop.billa.at/produkte/alma-dorfkaese-00598393",
+      "p": "fxex"
+    },
+    {
+      "sku": "00-850504",
+      "name": "Substral Dünger-Stäbchen Grünpflanzen",
+      "brand": "Substral",
+      "size": "30 Stk.",
+      "pack": "Paket",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-850504-0527286231-SwdJUQDx-medium.jpg",
+      "url": "https://shop.billa.at/produkte/substral-duengerstaebchen-gruenpflanzen-00850504",
+      "p": "j25w"
+    },
+    {
+      "sku": "00-859586",
+      "name": "Wella Wellaflex Haarspray Volumen",
+      "brand": "Wella",
+      "size": "250 ml",
+      "pack": "Dose",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-859586-0197419103-nbvqSvjA-medium.jpg",
+      "url": "https://shop.billa.at/produkte/wella-wellaflex-haarspray-volumen-00859586",
+      "p": "b05d"
+    }
+  ]
+}

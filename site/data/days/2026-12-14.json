@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-14",
-  "checked": "2026-12-10T08:48:55.932Z",
+  "checked": "2026-12-11T10:08:09.679Z",
   "classic": {
     "sku": "00-832791",
     "name": "Felix Erdäpfelgulasch",
@@ -37,15 +37,15 @@
       "p": "6cpb"
     },
     {
-      "sku": "00-754819",
-      "name": "Lindt Weihnachtsmann Waffel & Zimt",
-      "brand": "Lindt",
-      "size": "125 g",
-      "pack": "Stück",
-      "cat": "Saisonales",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-754819-620986787-UIaCTSz_-medium.jpg",
-      "url": "https://shop.billa.at/produkte/lindt-weihnachtsmann-waffel-und-zimt-00754819",
-      "p": "d65c"
+      "sku": "00-896691",
+      "name": "Whiskas Snacks Dentabites mit Huhn",
+      "brand": "Whiskas",
+      "size": "40 g",
+      "pack": "Packung",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-896691-0116010750-2ahbwnGM-medium.jpg",
+      "url": "https://shop.billa.at/produkte/whiskas-snacks-dentabites-mit-huhn-00896691",
+      "p": "3y31"
     },
     {
       "sku": "00-686842",
@@ -59,15 +59,15 @@
       "p": "k16w"
     },
     {
-      "sku": "00-761806",
-      "name": "Iglo Hühner Nuggets Vorteilspackung",
-      "brand": "iglo",
-      "size": "625 g",
-      "pack": "Beutel",
-      "cat": "Tiefkühl",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-761806-0129320912-xmQ5n-M7-medium.jpg",
-      "url": "https://shop.billa.at/produkte/iglo-huehner-nuggets-vorteilspackung-00761806",
-      "p": "ht2a"
+      "sku": "00-768914",
+      "name": "Pampers Pants Baby Dry Gr.5",
+      "brand": "Pampers",
+      "size": "50 Stk.",
+      "pack": "Packung",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-768914-0423883037-EIBVIgEq-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pampers-pants-baby-dry-gr5-00768914",
+      "p": "fkkt"
     }
   ]
 }
