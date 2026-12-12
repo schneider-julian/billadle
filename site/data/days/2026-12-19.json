@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "checked": "2026-12-12T10:30:26.952Z",
+  "classic": {
+    "sku": "00-863245",
+    "name": "Schwarzkopf Brillance Intensiv-Color-Creme Nr. 842 Kaschmirrot",
+    "brand": "Schwarzkopf",
+    "size": "1 Stk.",
+    "pack": "Paket",
+    "cat": "Drogerie & Kosmetik",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-863245-0856836571-Dx9gmk4f-medium.jpg",
+    "url": "https://shop.billa.at/produkte/schwarzkopf-brillance-intensivcolorcreme-nr-842-kaschmirrot-00863245",
+    "p": "fmal"
+  },
+  "kassa": [
+    {
+      "sku": "00-435836",
+      "name": "Ja! Natürlich Salami Geschnitten",
+      "brand": "Ja! Natürlich",
+      "size": "80 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-435836-814022779-ko8h9YFU-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-salami-geschnitten-00435836",
+      "p": "apms"
+    },
+    {
+      "sku": "00-867191",
+      "name": "Almdudler Original",
+      "brand": "Almdudler",
+      "size": "0,35 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-867191-0254297040-HyWPYbUO-medium.jpg",
+      "url": "https://shop.billa.at/produkte/almdudler-original-00867191",
+      "pfand": 14,
+      "p": "8b9r"
+    },
+    {
+      "sku": "00-394254",
+      "name": "Hink Wien Seesaibling in Rapsöl mit Basilikum",
+      "brand": "Hink Wien",
+      "size": "115 g",
+      "pack": "Dose",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-394254-0635271969-SYA_w4kJ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/hink-wien-seesaibling-in-rapsoel-mit-basilikum-00394254",
+      "p": "50o2"
+    },
+    {
+      "sku": "00-904319",
+      "name": "Ölz Protein Waffeln",
+      "brand": "Ölz",
+      "size": "130 g",
+      "pack": "Packung",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-904319-901178104-aI4J6cRr-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oelz-protein-waffeln-00904319",
+      "p": "3w5n"
+    },
+    {
+      "sku": "00-879180",
+      "name": "Lindt Pralinés du confiseur",
+      "brand": "Lindt",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-879180-0151214144-ZC_igbXD-medium.jpg",
+      "url": "https://shop.billa.at/produkte/lindt-pralines-du-confiseur-00879180",
+      "p": "lr62"
+    }
+  ]
+}
