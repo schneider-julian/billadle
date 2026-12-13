@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "checked": "2026-12-13T08:29:19.986Z",
+  "classic": {
+    "sku": "00-738391",
+    "name": "BILLA Pancakes",
+    "brand": "Billa immer gut",
+    "size": "280 g",
+    "pack": "Beutel",
+    "cat": "Brot & Gebäck",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-738391-982396022-HqhFesBe-medium.jpg",
+    "url": "https://shop.billa.at/produkte/billa-pancakes-00738391",
+    "p": "23g8"
+  },
+  "kassa": [
+    {
+      "sku": "00-750962",
+      "name": "Oro di Parma Pesto Rosso",
+      "brand": "Oro di Parma",
+      "size": "195 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-750962-1410749890-CNlSZ3im-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oro-di-parma-pesto-rosso-00750962",
+      "p": "2ntm"
+    },
+    {
+      "sku": "00-403172",
+      "name": "OM Magertopfen 0%",
+      "brand": "Obersteirische Molkerei",
+      "size": "250 g",
+      "pack": "Becher",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-403172-0182714920-DAZEDZM9-medium.jpg",
+      "url": "https://shop.billa.at/produkte/om-magertopfen-0-00403172",
+      "p": "bv9y"
+    },
+    {
+      "sku": "00-724766",
+      "name": "Ovomaltine Kakao",
+      "brand": "Ovomaltine",
+      "size": "750 g",
+      "pack": "Stück",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-724766-0147686556-ngIGhpcT-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ovomaltine-kakao-00724766",
+      "p": "kpgj"
+    },
+    {
+      "sku": "00-491946",
+      "name": "Clever Allzwecktücher Pure Frische",
+      "brand": "CLEVER",
+      "size": "80 Stk.",
+      "pack": "Packung",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-491946-633077722-j06APtLD-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-allzwecktuecher-pure-frische-00491946",
+      "p": "4h2i"
+    },
+    {
+      "sku": "00-958703",
+      "name": "Today Cremeseife Mandelmilch Spender",
+      "brand": "Today",
+      "size": "500 ml",
+      "pack": "Flasche",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-958703-0133922578-Sg7btUbk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/today-cremeseife-mandelmilch-spender-00958703",
+      "p": "4c89"
+    }
+  ]
+}
