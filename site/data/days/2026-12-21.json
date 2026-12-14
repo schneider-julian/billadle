@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "checked": "2026-12-14T08:57:49.200Z",
+  "classic": {
+    "sku": "00-451311",
+    "name": "Ja! Natürlich Bio-Vollkorn Haferflockenbrei",
+    "brand": "Ja! Natürlich",
+    "size": "250 g",
+    "pack": "Paket",
+    "cat": "Baby & Kleinkind",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-451311-960085718-8iFEQd71-medium.jpg",
+    "url": "https://shop.billa.at/produkte/ja-natuerlich-biovollkorn-haferflockenbrei-00451311",
+    "p": "g53b"
+  },
+  "kassa": [
+    {
+      "sku": "00-701933",
+      "name": "BILLA Polenta",
+      "brand": "BILLA Immer gut",
+      "size": "500 g",
+      "pack": "Stück",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-701933-0192080307-nA31r4oF-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-polenta-00701933",
+      "p": "ffrt"
+    },
+    {
+      "sku": "00-306123",
+      "name": "Babywell Aqua Tücher",
+      "brand": "Babywell",
+      "size": "162 Stk.",
+      "pack": "Paket",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-306123-941644149-Iomc2JBZ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/babywell-aqua-tuecher-00306123",
+      "p": "4zg3"
+    },
+    {
+      "sku": "00-633197",
+      "name": "Whiskas Sticks Reich an Lachs",
+      "brand": "Whiskas",
+      "size": "18 g",
+      "pack": "Packung",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-633197-0176776213-lb4uvPL8-medium.jpg",
+      "url": "https://shop.billa.at/produkte/whiskas-sticks-reich-an-lachs-00633197",
+      "p": "g1e7"
+    },
+    {
+      "sku": "00-880458",
+      "name": "Vegavita Leberkäse",
+      "brand": "Vegavita",
+      "size": "150 g",
+      "pack": "Packung",
+      "cat": "Rein Pflanzlich",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-880458-0421845376-gJFU6lMk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/vegavita-leberkaese-00880458",
+      "p": "96ec"
+    },
+    {
+      "sku": "00-954705",
+      "name": "Febreze 3Volution Duftstecker Frühlingserwachen Nachfüller",
+      "brand": "Febreze",
+      "size": "20 ml",
+      "pack": "Stück",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-954705-0144582560-NjyqsPmY-medium.jpg",
+      "url": "https://shop.billa.at/produkte/febreze-3volution-duftstecker-fruehlingserwachen-nachfueller-00954705",
+      "p": "4cu8"
+    }
+  ]
+}
