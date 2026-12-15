@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "checked": "2026-12-15T14:57:28.557Z",
+  "classic": {
+    "sku": "00-293184",
+    "name": "Topfenroulade Pfirsich",
+    "brand": "",
+    "size": "1 Stk.",
+    "pack": "Stück",
+    "cat": "Brot & Gebäck",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-293184-1003389568-93Q1dnuP-medium.jpg",
+    "url": "https://shop.billa.at/produkte/topfenroulade-pfirsich-00293184",
+    "p": "1q9e"
+  },
+  "kassa": [
+    {
+      "sku": "00-446970",
+      "name": "BILLA Bio Berglinsen",
+      "brand": "BILLA Bio",
+      "size": "500 g",
+      "pack": "Beutel",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-446970-0678349298-vM8QSyoD-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-bio-berglinsen-00446970",
+      "p": "itsd"
+    },
+    {
+      "sku": "00-917653",
+      "name": "Clever Pistazien geröstet & gesalzen",
+      "brand": "CLEVER",
+      "size": "250 g",
+      "pack": "Beutel",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-917653-0201791343-jfp_JAL0-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-pistazien-geroestet-und-gesalzen-00917653",
+      "p": "8uhi"
+    },
+    {
+      "sku": "00-315143",
+      "name": "Sierra Nevada Pale Ale",
+      "brand": "Sierra Nevada",
+      "size": "0,355 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-315143-2010271082-qgdkQ5Tk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/sierra-nevada-pale-ale-00315143",
+      "p": "3s5g"
+    },
+    {
+      "sku": "00-370793",
+      "name": "Ölz Marmor Gugelhupf",
+      "brand": "Ölz",
+      "size": "550 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-370793-395228931-1MFAC_UA-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oelz-marmor-gugelhupf-00370793",
+      "p": "5n8o"
+    },
+    {
+      "sku": "00-436597",
+      "name": "Woerle Salzburger Toast Scheiben",
+      "brand": "Woerle",
+      "size": "250 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-436597-0187199059-PRdZWrr4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/woerle-salzburger-toast-scheiben-00436597",
+      "p": "kfqz"
+    }
+  ]
+}
