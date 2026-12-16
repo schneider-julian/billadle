@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-23",
+  "checked": "2026-12-16T09:10:31.725Z",
+  "classic": {
+    "sku": "00-702836",
+    "name": "Küfferle Glückspilze Box",
+    "brand": "Küfferle",
+    "size": "414 g",
+    "pack": "Box",
+    "cat": "Saisonales",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-702836-0178257108-KsBLCdsw-medium.jpg",
+    "url": "https://shop.billa.at/produkte/kuefferle-glueckspilze-box-00702836",
+    "p": "fbn4"
+  },
+  "kassa": [
+    {
+      "sku": "00-860739",
+      "name": "Cirio Passata Rustica - Grob Passierte Tomaten",
+      "brand": "Cirio",
+      "size": "680 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-860739-0201836708-siodvpIk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/cirio-passata-rustica-grob-passierte-tomaten-00860739",
+      "p": "buej"
+    },
+    {
+      "sku": "00-891647",
+      "name": "Vöslauer Ohne",
+      "brand": "Vöslauer",
+      "size": "1 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-891647-1186849855--9dBzNF1-medium.jpg",
+      "url": "https://shop.billa.at/produkte/voeslauer-ohne-00891647",
+      "pfand": 29,
+      "p": "3mv7"
+    },
+    {
+      "sku": "00-345339",
+      "name": "Käseschnecke",
+      "brand": "",
+      "size": "113 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-345339-2120729414-O8PunrP3-medium.jpg",
+      "url": "https://shop.billa.at/produkte/kaeseschnecke-00345339",
+      "p": "2df7"
+    },
+    {
+      "sku": "00-880893",
+      "name": "Freda High Protein Pizza Tuna",
+      "brand": "Freda",
+      "size": "460 g",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-880893-1155266839-ElR2_8lI-medium.jpg",
+      "url": "https://shop.billa.at/produkte/freda-high-protein-pizza-tuna-00880893",
+      "p": "8tam"
+    },
+    {
+      "sku": "00-430598",
+      "name": "Schärdinger Gouda Scheiben",
+      "brand": "Schärdinger",
+      "size": "150 g",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-430598-2133709766-lnr-4KLI-medium.jpg",
+      "url": "https://shop.billa.at/produkte/schaerdinger-gouda-scheiben-00430598",
+      "p": "3odj"
+    }
+  ]
+}
