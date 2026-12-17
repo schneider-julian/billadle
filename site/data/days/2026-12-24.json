@@ -1,0 +1,75 @@
+{
+  "v": 1,
+  "date": "2026-12-24",
+  "checked": "2026-12-17T01:23:06.393Z",
+  "classic": {
+    "sku": "00-774164",
+    "name": "Stiegl Alkoholfrei",
+    "brand": "Stiegl",
+    "size": "0,5 l",
+    "pack": "Dose",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-774164-1703105189-KLY_n63V-medium.jpg",
+    "url": "https://shop.billa.at/produkte/stiegl-alkoholfrei-00774164",
+    "pfand": 25,
+    "p": "6ugq"
+  },
+  "kassa": [
+    {
+      "sku": "00-769978",
+      "name": "Rauch Happy Day Marillenspritzer",
+      "brand": "Rauch",
+      "size": "0,5 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769978-459964645-pcZlGbrE-medium.jpg",
+      "url": "https://shop.billa.at/produkte/rauch-happy-day-marillenspritzer-00769978",
+      "pfand": 25,
+      "p": "brdh"
+    },
+    {
+      "sku": "00-424563",
+      "name": "Dixi Traubenzucker",
+      "brand": "Dixi",
+      "size": "45 g",
+      "pack": "Paket",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-424563-319664930-1pyuIOoI-medium.jpg",
+      "url": "https://shop.billa.at/produkte/dixi-traubenzucker-00424563",
+      "p": "ikur"
+    },
+    {
+      "sku": "00-764414",
+      "name": "BILLA Instant Nudeln Huhn",
+      "brand": "Billa immer gut",
+      "size": "1 Stk.",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-764414-1495125476-KjyznE8A-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-instant-nudeln-huhn-00764414",
+      "p": "2b7b"
+    },
+    {
+      "sku": "00-468962",
+      "name": "BILLA Bio Weizenweckerl",
+      "brand": "BILLA Bio",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-468962-732175880-Os1qtitC-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-bio-weizenweckerl-00468962",
+      "p": "3w78"
+    },
+    {
+      "sku": "00-782176",
+      "name": "Tapas Fuet Chorizo Käse",
+      "brand": "",
+      "size": "150 g",
+      "pack": "Stück",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-782176-0292232351-YKn0vMb6-medium.jpg",
+      "url": "https://shop.billa.at/produkte/tapas-fuet-chorizo-kaese-00782176",
+      "p": "gc66"
+    }
+  ]
+}
