@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-25",
+  "checked": "2026-12-17T23:32:17.767Z",
+  "classic": {
+    "sku": "00-759958",
+    "name": "Schärdinger Knuspertraum Erdbeere",
+    "brand": "",
+    "size": "190 g",
+    "pack": "Becher",
+    "cat": "Kühlwaren",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-759958-0114107937-lk4ps_5--medium.jpg",
+    "url": "https://shop.billa.at/produkte/schaerdinger-knuspertraum-erdbeere-00759958",
+    "p": "cobh"
+  },
+  "kassa": [
+    {
+      "sku": "00-428686",
+      "name": "Meggle Knoblauchbutter",
+      "brand": "Meggle",
+      "size": "125 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-428686-66248112-P0IQT69z-medium.jpg",
+      "url": "https://shop.billa.at/produkte/meggle-knoblauchbutter-00428686",
+      "p": "1bei"
+    },
+    {
+      "sku": "00-767136",
+      "name": "ZooRoyal Vital-Menü",
+      "brand": "ZooRoyal",
+      "size": "750 g",
+      "pack": "Packung",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-767136-651662389-otpAMaCW-medium.jpg",
+      "url": "https://shop.billa.at/produkte/zooroyal-vitalmenue-00767136",
+      "p": "ksvc"
+    },
+    {
+      "sku": "00-726186",
+      "name": "Lays Chips Red Paprika",
+      "brand": "Lays",
+      "size": "150 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-726186-1936953791-flcaDbjv-medium.jpg",
+      "url": "https://shop.billa.at/produkte/lays-chips-red-paprika-00726186",
+      "p": "houq"
+    },
+    {
+      "sku": "00-308188",
+      "name": "Fruchtbar Quetsche Apfel-Birne-Traube",
+      "brand": "Fruchtbar",
+      "size": "120 g",
+      "pack": "Beutel",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-308188-0585372491-gKDmPVW4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/fruchtbar-quetsche-apfelbirnetraube-00308188",
+      "p": "6img"
+    },
+    {
+      "sku": "00-867662",
+      "name": "Vandal Mottenkissen Blütenfrisch",
+      "brand": "Vandal",
+      "size": "3 Stk.",
+      "pack": "Packung",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-867662-1491018022-oEohxJZ3-medium.jpg",
+      "url": "https://shop.billa.at/produkte/vandal-mottenkissen-bluetenfrisch-00867662",
+      "p": "7erz"
+    }
+  ]
+}

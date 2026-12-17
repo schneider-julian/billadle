@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-23",
-  "checked": "2026-12-17T01:23:06.393Z",
+  "checked": "2026-12-17T23:32:17.767Z",
   "classic": {
     "sku": "00-702836",
     "name": "Küfferle Glückspilze Box",
@@ -26,16 +26,16 @@
       "p": "buej"
     },
     {
-      "sku": "00-891647",
-      "name": "Vöslauer Ohne",
-      "brand": "Vöslauer",
-      "size": "1 l",
-      "pack": "Flasche",
+      "sku": "00-770008",
+      "name": "Egger Zisch Alkoholfrei",
+      "brand": "Egger",
+      "size": "0,5 l",
+      "pack": "Dose",
       "cat": "Getränke",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-891647-1186849855--9dBzNF1-medium.jpg",
-      "url": "https://shop.billa.at/produkte/voeslauer-ohne-00891647",
-      "pfand": 29,
-      "p": "3mv7"
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-770008-0396588150-Lo7R7YA3-medium.jpg",
+      "url": "https://shop.billa.at/produkte/egger-zisch-alkoholfrei-00770008",
+      "pfand": 25,
+      "p": "6npi"
     },
     {
       "sku": "00-345339",

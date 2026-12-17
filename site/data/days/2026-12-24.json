@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-12-24",
-  "checked": "2026-12-17T01:23:06.393Z",
+  "checked": "2026-12-17T23:32:17.767Z",
   "classic": {
     "sku": "00-774164",
     "name": "Stiegl Alkoholfrei",
@@ -16,16 +16,15 @@
   },
   "kassa": [
     {
-      "sku": "00-769978",
-      "name": "Rauch Happy Day Marillenspritzer",
-      "brand": "Rauch",
-      "size": "0,5 l",
-      "pack": "Flasche",
-      "cat": "Getränke",
-      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769978-459964645-pcZlGbrE-medium.jpg",
-      "url": "https://shop.billa.at/produkte/rauch-happy-day-marillenspritzer-00769978",
-      "pfand": 25,
-      "p": "brdh"
+      "sku": "00-575421",
+      "name": "Die Grillerei Tzatziki",
+      "brand": "Die Grillerei",
+      "size": "500 g",
+      "pack": "Becher",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-575421-0180999951-paNiI72X-medium.jpg",
+      "url": "https://shop.billa.at/produkte/die-grillerei-tzatziki-00575421",
+      "p": "ccn1"
     },
     {
       "sku": "00-424563",
@@ -41,7 +40,7 @@
     {
       "sku": "00-764414",
       "name": "BILLA Instant Nudeln Huhn",
-      "brand": "Billa immer gut",
+      "brand": "BILLA Immer gut",
       "size": "1 Stk.",
       "pack": "Packung",
       "cat": "Vorratsschrank",
