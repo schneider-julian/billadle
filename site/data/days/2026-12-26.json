@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-26",
+  "checked": "2026-12-18T23:34:47.859Z",
+  "classic": {
+    "sku": "00-712252",
+    "name": "Barilla Lasagne",
+    "brand": "Barilla",
+    "size": "250 g",
+    "pack": "Packung",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-712252-525676843-dQoP21f2-medium.jpg",
+    "url": "https://shop.billa.at/produkte/barilla-lasagne-00712252",
+    "p": "7jw9"
+  },
+  "kassa": [
+    {
+      "sku": "00-755291",
+      "name": "Ja! Natürlich Bio-Weisswürstel",
+      "brand": "Ja! Natürlich",
+      "size": "200 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-755291-1370037538-xPunaonk-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-bioweisswuerstel-00755291",
+      "p": "jnr4"
+    },
+    {
+      "sku": "00-869399",
+      "name": "Clever Schoko-Keks Sticks Milchschokolade",
+      "brand": "CLEVER",
+      "size": "90 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-869399-0155609528-GBJFEJ-L-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-schokokeks-sticks-milchschokolade-00869399",
+      "p": "8evn"
+    },
+    {
+      "sku": "00-540643",
+      "name": "Bonduelle Kichererbsen",
+      "brand": "Bonduelle",
+      "size": "150 g",
+      "pack": "Dose",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-540643-0144005007-UsdCqYt2-medium.jpg",
+      "url": "https://shop.billa.at/produkte/bonduelle-kichererbsen-00540643",
+      "p": "b8g7"
+    },
+    {
+      "sku": "00-398481",
+      "name": "Pril Power Feige",
+      "brand": "Pril",
+      "size": "450 ml",
+      "pack": "Flasche",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-398481-1166318532-RVSEes4P-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pril-power-feige-00398481",
+      "p": "koxm"
+    },
+    {
+      "sku": "00-429100",
+      "name": "Da komm ich her! Zwiebel Gelb",
+      "brand": "Da komm ich her!",
+      "size": "1 kg",
+      "pack": "Netz",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-429100-738130977-FUHlenoI-medium.jpg",
+      "url": "https://shop.billa.at/produkte/da-komm-ich-her-zwiebel-gelb-00429100",
+      "p": "5vc3"
+    }
+  ]
+}
