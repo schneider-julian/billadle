@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "checked": "2026-12-20T23:22:37.554Z",
+  "classic": {
+    "sku": "00-873347",
+    "name": "Wagner AirFryer Salami",
+    "brand": "Wagner",
+    "size": "195 g",
+    "pack": "Packung",
+    "cat": "Tiefkühl",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-873347-1432383404-VH3otPx3-medium.jpg",
+    "url": "https://shop.billa.at/produkte/wagner-airfryer-salami-00873347",
+    "p": "951v"
+  },
+  "kassa": [
+    {
+      "sku": "00-777604",
+      "name": "Gasteiner Infinity Water Holunder-Limette",
+      "brand": "Gasteiner",
+      "size": "0,33 l",
+      "pack": "Dose",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-777604-1977342963-qiDDOAKD-medium.jpg",
+      "url": "https://shop.billa.at/produkte/gasteiner-infinity-water-holunderlimette-00777604",
+      "pfand": 25,
+      "p": "9dk2"
+    },
+    {
+      "sku": "00-885823",
+      "name": "Ledo Bananko Eis",
+      "brand": "Ledo",
+      "size": "255 ml",
+      "pack": "Packung",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-885823-1580196590-x2V95R6v-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ledo-bananko-eis-00885823",
+      "p": "fm2n"
+    },
+    {
+      "sku": "00-499799",
+      "name": "Tempo Taschentücher Ultrasoft & Pur Duo Box",
+      "brand": "Tempo",
+      "size": "180",
+      "pack": "Packung",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-499799-095690031-mL_9yAZD-medium.jpg",
+      "url": "https://shop.billa.at/produkte/tempo-taschentuecher-ultrasoft-und-pur-duo-box-00499799",
+      "p": "53gw"
+    },
+    {
+      "sku": "00-876116",
+      "name": "BI HOME Küchenrolle",
+      "brand": "Bi HOME",
+      "size": "6",
+      "pack": "Packung",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-876116-0185174917-IHDmzVy--medium.jpg",
+      "url": "https://shop.billa.at/produkte/bi-home-kuechenrolle-00876116",
+      "p": "g71u"
+    },
+    {
+      "sku": "00-895303",
+      "name": "BARILLA SUGO PIZZA SAUCE",
+      "brand": "",
+      "size": "400 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-895303-0179081366-1ywAcJQV-medium.jpg",
+      "url": "https://shop.billa.at/produkte/barilla-sugo-pizza-sauce-00895303",
+      "p": "6xpr"
+    }
+  ]
+}

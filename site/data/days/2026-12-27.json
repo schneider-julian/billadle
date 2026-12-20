@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-27",
+  "checked": "2026-12-20T23:22:37.554Z",
+  "classic": {
+    "sku": "00-778677",
+    "name": "Talisker Storm Single Malt Scotch Whisky",
+    "brand": "Talisker",
+    "size": "0,7 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-778677-1698181505-RKalCxmV-medium.jpg",
+    "url": "https://shop.billa.at/produkte/talisker-storm-single-malt-scotch-whisky-00778677",
+    "p": "6fvb"
+  },
+  "kassa": [
+    {
+      "sku": "00-410607",
+      "name": "SanLucar Heidelbeeren",
+      "brand": "SanLucar",
+      "size": "125 g",
+      "pack": "Tasse",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-410607-0121154353-IItANmtY-medium.jpg",
+      "url": "https://shop.billa.at/produkte/sanlucar-heidelbeeren-00410607",
+      "p": "ki0i"
+    },
+    {
+      "sku": "00-377060",
+      "name": "nimm2 Lachgummi Shakies",
+      "brand": "nimm2",
+      "size": "225 g",
+      "pack": "Beutel",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-377060-0808658484-YSjF2APG-medium.jpg",
+      "url": "https://shop.billa.at/produkte/nimm2-lachgummi-shakies-00377060",
+      "p": "9srp"
+    },
+    {
+      "sku": "00-885352",
+      "name": "Waldviertler Bärlauchkäse vom Schaf - Die Käsemacher",
+      "brand": "Die Käsemacher",
+      "size": "120 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-885352-0118160959-Fgo8V3rn-medium.jpg",
+      "url": "https://shop.billa.at/produkte/waldviertler-baerlauchkaese-vom-schaf-die-kaesemacher-00885352",
+      "p": "airr"
+    },
+    {
+      "sku": "00-875452",
+      "name": "Omami Kichererbsentofu Simply Smoked",
+      "brand": "Omami",
+      "size": "200 g",
+      "pack": "Karton",
+      "cat": "Rein Pflanzlich",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-875452-0787310145-HgLn3Jj_-medium.png",
+      "url": "https://shop.billa.at/produkte/omami-kichererbsentofu-simply-smoked-00875452",
+      "p": "attn"
+    },
+    {
+      "sku": "00-777097",
+      "name": "Revo Salmon Asian Fusion Style",
+      "brand": "Revo",
+      "size": "110 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-777097-1849540537-RKbvGUl4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/revo-salmon-asian-fusion-style-00777097",
+      "p": "tj1"
+    }
+  ]
+}
