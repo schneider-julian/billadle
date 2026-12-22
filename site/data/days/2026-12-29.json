@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "checked": "2026-12-22T02:03:28.460Z",
+  "classic": {
+    "sku": "00-443042",
+    "name": "BILLA Bio Spaghetti",
+    "brand": "BILLA Bio",
+    "size": "500 g",
+    "pack": "Beutel",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-443042-845764714-4P_bneyj-medium.jpg",
+    "url": "https://shop.billa.at/produkte/billa-bio-spaghetti-00443042",
+    "p": "83f9"
+  },
+  "kassa": [
+    {
+      "sku": "00-635339",
+      "name": "Valino Badefarben in Dose",
+      "brand": "Valino",
+      "size": "10 Stk.",
+      "pack": "Dose",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-635339-0126272332-Bnzo5znQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/valino-badefarben-in-dose-00635339",
+      "p": "cf09"
+    },
+    {
+      "sku": "00-101104",
+      "name": "Berger Krenschinken geschnitten",
+      "brand": "Berger",
+      "size": "100 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-101104-124619428-annGTOB3-medium.jpg",
+      "url": "https://shop.billa.at/produkte/berger-krenschinken-geschnitten-00101104",
+      "p": "19fv"
+    },
+    {
+      "sku": "00-284797",
+      "name": "Illy Kapseln Espresso Forte",
+      "brand": "Illy",
+      "size": "57 g",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-284797-1778179099-4Kg0VNU5-medium.jpg",
+      "url": "https://shop.billa.at/produkte/illy-kapseln-espresso-forte-00284797",
+      "p": "gjrx"
+    },
+    {
+      "sku": "00-737271",
+      "name": "Aida Makronen",
+      "brand": "Aida",
+      "size": "120 g",
+      "pack": "Karton",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-737271-1864422774-TyRDSfcv-medium.jpg",
+      "url": "https://shop.billa.at/produkte/aida-makronen-00737271",
+      "p": "iihx"
+    },
+    {
+      "sku": "00-613335",
+      "name": "Ja! Natürlich Bio-Emmentaler Scheiben",
+      "brand": "Ja! Natürlich",
+      "size": "120 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-613335-221842872-spABSEta-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-bioemmentaler-scheiben-00613335",
+      "p": "8fgb"
+    }
+  ]
+}
