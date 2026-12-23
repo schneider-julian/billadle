@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "checked": "2026-12-23T00:21:31.850Z",
+  "classic": {
+    "sku": "00-274384",
+    "name": "Quinta Do Portal 29 Grapes Reserve Porto",
+    "brand": "Quinta do Portal",
+    "size": "0,75 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-274384-2009356040-WSobrCLy-medium.jpg",
+    "url": "https://shop.billa.at/produkte/quinta-do-portal-29-grapes-reserve-porto-00274384",
+    "p": "akxy"
+  },
+  "kassa": [
+    {
+      "sku": "00-651606",
+      "name": "Ja! Natürlich Vollmilch länger frisch 3.5%",
+      "brand": "Ja! Natürlich",
+      "size": "1 l",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-651606-820790735-m2-bx-_L-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-vollmilch-laenger-frisch-35-00651606",
+      "p": "9x99"
+    },
+    {
+      "sku": "00-902067",
+      "name": "Oatly Haferdrink Fiber Low Calorie",
+      "brand": "Oatly",
+      "size": "1 l",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-902067-0146147566-PScKX4Iv-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oatly-haferdrink-fiber-low-calorie-00902067",
+      "p": "akgk"
+    },
+    {
+      "sku": "00-38886",
+      "name": "Sandwich-Brötchen mit Schinken",
+      "brand": "",
+      "size": "1 Stk.",
+      "pack": "Stück",
+      "cat": "Platten, Brötchen & Co.",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-38886-2005452482-u6TbQZpn-medium.jpg",
+      "url": "https://shop.billa.at/produkte/sandwichbroetchen-mit-schinken-0038886",
+      "p": "19c7"
+    },
+    {
+      "sku": "00-780905",
+      "name": "Fentimans Curiosity Cola",
+      "brand": "Fentimans",
+      "size": "0,275 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-780905-0371987499-H5Vi9rBB-medium.jpg",
+      "url": "https://shop.billa.at/produkte/fentimans-curiosity-cola-00780905",
+      "p": "heap"
+    },
+    {
+      "sku": "00-772793",
+      "name": "Milka Haselnuss",
+      "brand": "Milka",
+      "size": "90 g",
+      "pack": "Tafel",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-772793-0164766896-KrMNbvEy-medium.jpg",
+      "url": "https://shop.billa.at/produkte/milka-haselnuss-00772793",
+      "p": "l4bl"
+    }
+  ]
+}
