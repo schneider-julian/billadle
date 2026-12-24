@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "checked": "2026-12-24T00:10:48.077Z",
+  "classic": {
+    "sku": "00-352570",
+    "name": "Pesendorfer Himbeeren ganze Frucht",
+    "brand": "Pesendorfer",
+    "size": "30 g",
+    "pack": "Beutel",
+    "cat": "Obst & Gemüse",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-352570-0102991621-ng2WKRTJ-medium.jpg",
+    "url": "https://shop.billa.at/produkte/pesendorfer-himbeeren-ganze-frucht-00352570",
+    "p": "f669"
+  },
+  "kassa": [
+    {
+      "sku": "00-865645",
+      "name": "fyl Sirup Pfirsich Eistee - zuckerfrei",
+      "brand": "fyl",
+      "size": "0,048 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-865645-0745307649-hK8eX7hG-medium.jpg",
+      "url": "https://shop.billa.at/produkte/fyl-sirup-pfirsich-eistee-zuckerfrei-00865645",
+      "p": "bnb9"
+    },
+    {
+      "sku": "00-721244",
+      "name": "Nivea Sun Spray Schutz und Bräune LSF 20",
+      "brand": "Nivea",
+      "size": "200 ml",
+      "pack": "Spray",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-721244-0102747672-XqSfoMO--medium.jpg",
+      "url": "https://shop.billa.at/produkte/nivea-sun-spray-schutz-und-braeune-lsf-20-00721244",
+      "p": "44pp"
+    },
+    {
+      "sku": "00-593922",
+      "name": "Alnatura Karotte-Zucchini-Süsskartoffel mit Rind",
+      "brand": "Alnatura",
+      "size": "220 g",
+      "pack": "Glas",
+      "cat": "Baby & Kleinkind",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-593922-0180788913-w2bcNieX-medium.jpg",
+      "url": "https://shop.billa.at/produkte/alnatura-karottezucchinisuesskartoffel-mit-rind-00593922",
+      "p": "3e0t"
+    },
+    {
+      "sku": "00-725010",
+      "name": "Clever Marillenroulade",
+      "brand": "CLEVER",
+      "size": "400 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-725010-0109052118-bhy-r2rA-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-marillenroulade-00725010",
+      "p": "5xre"
+    },
+    {
+      "sku": "00-680509",
+      "name": "Agromonte Kirschtomaten Pastasauce",
+      "brand": "Agromonte",
+      "size": "330 g",
+      "pack": "Flasche",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-680509-0391500167-nTDduexZ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/agromonte-kirschtomaten-pastasauce-00680509",
+      "p": "ex01"
+    }
+  ]
+}
