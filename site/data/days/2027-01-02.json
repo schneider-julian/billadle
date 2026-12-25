@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2027-01-02",
+  "checked": "2026-12-25T23:52:24.347Z",
+  "classic": {
+    "sku": "00-794017",
+    "name": "Ja! Natürlich Cranberry Granola Knuspermüsli",
+    "brand": "Ja! Natürlich",
+    "size": "350 g",
+    "pack": "Packung",
+    "cat": "Vorratsschrank",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-794017-0521484414-MKWRQb7Q-medium.jpg",
+    "url": "https://shop.billa.at/produkte/ja-natuerlich-cranberry-granola-knuspermuesli-00794017",
+    "p": "dqxk"
+  },
+  "kassa": [
+    {
+      "sku": "00-761768",
+      "name": "Look by Bipa Nagellackentferner acetonfrei Mandel",
+      "brand": "Look by Bipa",
+      "size": "200 ml",
+      "pack": "Stück",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-761768-1873905233-Fa-73U3X-medium.jpg",
+      "url": "https://shop.billa.at/produkte/look-by-bipa-nagellackentferner-acetonfrei-mandel-00761768",
+      "p": "5cmv"
+    },
+    {
+      "sku": "00-776473",
+      "name": "Ölz Landbrot Weizenmischbrot",
+      "brand": "Ölz",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-776473-0557507086--Ch2yE87-medium.jpg",
+      "url": "https://shop.billa.at/produkte/oelz-landbrot-weizenmischbrot-00776473",
+      "p": "agxt"
+    },
+    {
+      "sku": "00-902040",
+      "name": "Glade Touch & Fresh Pure Clean Linen Minispray Nachfüller",
+      "brand": "Glade",
+      "size": "1 Stk.",
+      "pack": "Stück",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-902040-1123083974-N6Y4LnMe-medium.jpg",
+      "url": "https://shop.billa.at/produkte/glade-touch-und-fresh-pure-clean-linen-minispray-nachfueller-00902040",
+      "p": "1ptd"
+    },
+    {
+      "sku": "00-757924",
+      "name": "Stadtküche Bio Laibchen Spinat & Käse",
+      "brand": "Stadtküche",
+      "size": "400 g",
+      "pack": "Beutel",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-757924-0666413383--0ysv-RJ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/stadtkueche-bio-laibchen-spinat-und-kaese-00757924",
+      "p": "ff9k"
+    },
+    {
+      "sku": "00-769569",
+      "name": "Waldquelle Waldbeere",
+      "brand": "Waldquelle",
+      "size": "1 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769569-1773384939-IPpy-tO7-medium.jpg",
+      "url": "https://shop.billa.at/produkte/waldquelle-waldbeere-00769569",
+      "pfand": 25,
+      "p": "aimy"
+    }
+  ]
+}
