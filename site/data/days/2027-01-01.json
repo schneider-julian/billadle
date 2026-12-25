@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2027-01-01",
+  "checked": "2026-12-25T00:03:58.376Z",
+  "classic": {
+    "sku": "00-242251",
+    "name": "Marlenka Honigkugeln mit Kakao",
+    "brand": "Marlenka",
+    "size": "235 g",
+    "pack": "Stück",
+    "cat": "Brot & Gebäck",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-242251-1780495787-q5AQwNWd-medium.jpg",
+    "url": "https://shop.billa.at/produkte/marlenka-honigkugeln-mit-kakao-00242251",
+    "p": "3ll"
+  },
+  "kassa": [
+    {
+      "sku": "00-777656",
+      "name": "Dr. Oetker Vitalis Müsli Knusper Plus Double Choc",
+      "brand": "Dr. Oetker",
+      "size": "420 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-777656-0256902339-wK6t6BNG-medium.jpg",
+      "url": "https://shop.billa.at/produkte/dr-oetker-vitalis-muesli-knusper-plus-double-choc-00777656",
+      "p": "7tqr"
+    },
+    {
+      "sku": "00-516483",
+      "name": "Yuu'n Mee Oktopus Stücke gekocht",
+      "brand": "Yuu´n Mee",
+      "size": "300 g",
+      "pack": "Beutel",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-516483-883958686-fBLz3Ujc-medium.jpg",
+      "url": "https://shop.billa.at/produkte/yuun-mee-oktopus-stuecke-gekocht-00516483",
+      "p": "m3z6"
+    },
+    {
+      "sku": "00-905330",
+      "name": "Segafredo Barista Organico Bohne",
+      "brand": "Segafredo",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-905330-1987077431-1EyK5YBL-medium.jpg",
+      "url": "https://shop.billa.at/produkte/segafredo-barista-organico-bohne-00905330",
+      "p": "fv2t"
+    },
+    {
+      "sku": "00-513424",
+      "name": "Dog's Love Adult Ente",
+      "brand": "Dog's Love",
+      "size": "800 g",
+      "pack": "Dose",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-513424-736061384-Jk5L2DnS-medium.jpg",
+      "url": "https://shop.billa.at/produkte/dogs-love-adult-ente-00513424",
+      "p": "bfc4"
+    },
+    {
+      "sku": "00-608969",
+      "name": "Schmankerl-Platte",
+      "brand": "",
+      "size": "1 Stk.",
+      "pack": "",
+      "cat": "Platten, Brötchen & Co.",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-608969-1866054011-u46oU7uQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/schmankerlplatte-00608969",
+      "p": "h9wq"
+    }
+  ]
+}
