@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2027-01-03",
+  "checked": "2026-12-26T23:33:54.033Z",
+  "classic": {
+    "sku": "00-904877",
+    "name": "Argeta Meatless Rind",
+    "brand": "Argeta",
+    "size": "95 g",
+    "pack": "Dose",
+    "cat": "Kühlwaren",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-904877-0159650651-suwv2WMR-medium.jpg",
+    "url": "https://shop.billa.at/produkte/argeta-meatless-rind-00904877",
+    "p": "612c"
+  },
+  "kassa": [
+    {
+      "sku": "00-932905",
+      "name": "Capsup Chili Paste Schuschika",
+      "brand": "Capsup",
+      "size": "180 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-932905-0163800445-RJsNBOG4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/capsup-chili-paste-schuschika-00932905",
+      "p": "emhf"
+    },
+    {
+      "sku": "00-504962",
+      "name": "Président Sainte Maure Ziegenrolle",
+      "brand": "President",
+      "size": "200 g",
+      "pack": "Stück",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-504962-218413969-8jgNynBB-medium.jpg",
+      "url": "https://shop.billa.at/produkte/president-sainte-maure-ziegenrolle-00504962",
+      "p": "5bnz"
+    },
+    {
+      "sku": "00-722325",
+      "name": "Tyrrells Chips Cheddar & Chive",
+      "brand": "Tyrrells",
+      "size": "150 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-722325-0124177065-ynSPVnio-medium.jpg",
+      "url": "https://shop.billa.at/produkte/tyrrells-chips-cheddar-und-chive-00722325",
+      "p": "2m6e"
+    },
+    {
+      "sku": "00-769615",
+      "name": "Waldquelle Erdbeere-Himbeere Still",
+      "brand": "Waldquelle",
+      "size": "0,5 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769615-0519608500-rOq0DYj4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/waldquelle-erdbeerehimbeere-still-00769615",
+      "pfand": 25,
+      "p": "imwp"
+    },
+    {
+      "sku": "00-850895",
+      "name": "Opti Parkett- und Laminatpflege",
+      "brand": "Opti",
+      "size": "1 l",
+      "pack": "Flasche",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-850895-0592985684-MwGX9PFu-medium.jpg",
+      "url": "https://shop.billa.at/produkte/opti-parkett-und-laminatpflege-00850895",
+      "p": "amrg"
+    }
+  ]
+}
