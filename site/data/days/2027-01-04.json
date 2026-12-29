@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2027-01-04",
+  "checked": "2026-12-29T02:54:09.880Z",
+  "classic": {
+    "sku": "00-431184",
+    "name": "Küfferle Schirmchen Einhorn 18er",
+    "brand": "Küfferle",
+    "size": "243 g",
+    "pack": "Packung",
+    "cat": "Saisonales",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-431184-0955677557-5UnjgdOW-medium.jpg",
+    "url": "https://shop.billa.at/produkte/kuefferle-schirmchen-einhorn-18er-00431184",
+    "p": "lb7r"
+  },
+  "kassa": [
+    {
+      "sku": "00-647844",
+      "name": "Felix Seaside Sensations",
+      "brand": "Purina Felix",
+      "size": "2 kg",
+      "pack": "Sack",
+      "cat": "Haustier",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-647844-569350044-H2DNNx9B-medium.jpg",
+      "url": "https://shop.billa.at/produkte/felix-seaside-sensations-00647844",
+      "p": "fbgp"
+    },
+    {
+      "sku": "00-292968",
+      "name": "Clever Haferflocken Kernig",
+      "brand": "CLEVER",
+      "size": "500 g",
+      "pack": "Beutel",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-292968-1303398994-sNVBC6OA-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-haferflocken-kernig-00292968",
+      "p": "5y4c"
+    },
+    {
+      "sku": "00-887574",
+      "name": "Jack Link's Beef Bar",
+      "brand": "Jack Link's",
+      "size": "22,5 g",
+      "pack": "Stück",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-887574-0161551768-leyJmkf4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/jack-links-beef-bar-00887574",
+      "p": "1bej"
+    },
+    {
+      "sku": "00-286471",
+      "name": "Häagen-Dazs Macadamia Nut Brittle",
+      "brand": "Häagen-Dazs",
+      "size": "460 ml",
+      "pack": "Becher",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-286471-1757911881-PaECkflU-medium.jpg",
+      "url": "https://shop.billa.at/produkte/haeagendazs-macadamia-nut-brittle-00286471",
+      "p": "ed60"
+    },
+    {
+      "sku": "00-865140",
+      "name": "Barettino Zaffiro Alkoholfrei",
+      "brand": "Barettino",
+      "size": "0,7 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-865140-0139027082-qOhVTJ8N-medium.jpg",
+      "url": "https://shop.billa.at/produkte/barettino-zaffiro-alkoholfrei-00865140",
+      "p": "dwhh"
+    }
+  ]
+}

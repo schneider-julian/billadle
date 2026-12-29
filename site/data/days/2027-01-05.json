@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2027-01-05",
+  "checked": "2026-12-29T02:54:09.880Z",
+  "classic": {
+    "sku": "00-779012",
+    "name": "Lillet White Peach",
+    "brand": "Lillet",
+    "size": "0,2 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-779012-1995395162-5xPqrUQs-medium.jpg",
+    "url": "https://shop.billa.at/produkte/lillet-white-peach-00779012",
+    "p": "eeer"
+  },
+  "kassa": [
+    {
+      "sku": "00-700790",
+      "name": "BILLA Genusswelt Vitel Tonné",
+      "brand": "BILLA Genusswelt",
+      "size": "170 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-700790-0181176467-0AxarnUh-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-genusswelt-vitel-tonne-00700790",
+      "p": "gaia"
+    },
+    {
+      "sku": "00-704043",
+      "name": "Höllinger Bio Johannisbeernektar",
+      "brand": "Höllinger",
+      "size": "1 l",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-704043-0213284172-rhQaoDRE-medium.jpg",
+      "url": "https://shop.billa.at/produkte/hoellinger-bio-johannisbeernektar-00704043",
+      "p": "khzp"
+    },
+    {
+      "sku": "00-260980",
+      "name": "Clever Emmentaler gerieben",
+      "brand": "CLEVER",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-260980-707267547-_mplG_dQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-emmentaler-gerieben-00260980",
+      "p": "gv8"
+    },
+    {
+      "sku": "00-509034",
+      "name": "Rummo Spaghettini Kampanien",
+      "brand": "Rummo",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-509034-1452897200-BK4i4fz4-medium.jpg",
+      "url": "https://shop.billa.at/produkte/rummo-spaghettini-kampanien-00509034",
+      "p": "iz2e"
+    },
+    {
+      "sku": "00-837501",
+      "name": "Swirl Staubsaugerbeutel S 67",
+      "brand": "Swirl",
+      "size": "4 Stk.",
+      "pack": "Packung",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-837501-027933612-5dtT7CXK-medium.jpg",
+      "url": "https://shop.billa.at/produkte/swirl-staubsaugerbeutel-s-67-00837501",
+      "p": "y27"
+    }
+  ]
+}
