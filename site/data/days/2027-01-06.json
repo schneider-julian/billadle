@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2027-01-06",
+  "checked": "2026-12-30T01:16:53.236Z",
+  "classic": {
+    "sku": "00-703972",
+    "name": "Vegavita saure Gummiherzen",
+    "brand": "Vegavita",
+    "size": "200 g",
+    "pack": "Beutel",
+    "cat": "Süßes & Salziges",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-703972-0104722459-GWF4-TXN-medium.jpg",
+    "url": "https://shop.billa.at/produkte/vegavita-saure-gummiherzen-00703972",
+    "p": "jri"
+  },
+  "kassa": [
+    {
+      "sku": "00-769842",
+      "name": "innocent Smoothie Berry Antioxidant",
+      "brand": "innocent",
+      "size": "0,3 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-769842-0968240833--S28GYXb-medium.jpg",
+      "url": "https://shop.billa.at/produkte/innocent-smoothie-berry-antioxidant-00769842",
+      "pfand": 25,
+      "p": "imga"
+    },
+    {
+      "sku": "00-724983",
+      "name": "BILLA Mango",
+      "brand": "Billa immer gut",
+      "size": "300 g",
+      "pack": "Schachtel",
+      "cat": "Tiefkühl",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-724983-0166135050-uJ9rD3-5-medium.jpg",
+      "url": "https://shop.billa.at/produkte/billa-mango-00724983",
+      "p": "4cfl"
+    },
+    {
+      "sku": "00-325271",
+      "name": "Pantene Pro-V Glatt & Seidig Shampoo",
+      "brand": "Pantene",
+      "size": "300 ml",
+      "pack": "Flasche",
+      "cat": "Drogerie & Kosmetik",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-325271-0180439938-Ng0epD8d-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pantene-prov-glatt-und-seidig-shampoo-00325271",
+      "p": "ervo"
+    },
+    {
+      "sku": "00-607059",
+      "name": "Alpro Soja Drink Ungesüßt",
+      "brand": "Alpro",
+      "size": "1 l",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-607059-0150580146-wLJvGTud-medium.jpg",
+      "url": "https://shop.billa.at/produkte/alpro-soja-drink-ungesuesst-00607059",
+      "p": "5cyp"
+    },
+    {
+      "sku": "00-89569",
+      "name": "Sauwald Erdäpfel rotschalig",
+      "brand": "Sauwald",
+      "size": "2 kg",
+      "pack": "Netz",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-89569-0859290379-ODxvc4dW-medium.jpg",
+      "url": "https://shop.billa.at/produkte/sauwald-erdaepfel-rotschalig-0089569",
+      "p": "lhx4"
+    }
+  ]
+}
