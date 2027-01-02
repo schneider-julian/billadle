@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2027-01-07",
+  "checked": "2027-01-02T01:10:07.850Z",
+  "classic": {
+    "sku": "00-448079",
+    "name": "Gesellmann zb",
+    "brand": "Gesellmann",
+    "size": "0,75 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-448079-1041616785-KoC0Tnxa-medium.jpg",
+    "url": "https://shop.billa.at/produkte/gesellmann-zb-00448079",
+    "p": "fsdl"
+  },
+  "kassa": [
+    {
+      "sku": "00-738260",
+      "name": "Pischinger Wiener Törtchen Sissi",
+      "brand": "Pischinger",
+      "size": "50 g",
+      "pack": "Packung",
+      "cat": "Süßes & Salziges",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-738260-0405576781-IEaj5wSt-medium.jpg",
+      "url": "https://shop.billa.at/produkte/pischinger-wiener-toertchen-sissi-00738260",
+      "p": "8pnf"
+    },
+    {
+      "sku": "00-736219",
+      "name": "Julius Meinl Ribisel passiert",
+      "brand": "Julius Meinl",
+      "size": "350 g",
+      "pack": "Glas",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-736219-018807557-7VfbAMUR-medium.jpg",
+      "url": "https://shop.billa.at/produkte/julius-meinl-ribisel-passiert-00736219",
+      "p": "a6hj"
+    },
+    {
+      "sku": "00-372855",
+      "name": "Select Aperitivo Bitter",
+      "brand": "Select",
+      "size": "0,7 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-372855-038353221-D3-kcY0T-medium.jpg",
+      "url": "https://shop.billa.at/produkte/select-aperitivo-bitter-00372855",
+      "p": "8z9p"
+    },
+    {
+      "sku": "00-876823",
+      "name": "Clever Salami Sticks XXL",
+      "brand": "CLEVER",
+      "size": "200 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-876823-0766458357-D4vr6kNQ-medium.jpg",
+      "url": "https://shop.billa.at/produkte/clever-salami-sticks-xxl-00876823",
+      "p": "3k14"
+    },
+    {
+      "sku": "00-954624",
+      "name": "Febreze 3Volution Duftstecker Lenor Aprilfrisch Nachfüller",
+      "brand": "Febreze",
+      "size": "20 ml",
+      "pack": "Stück",
+      "cat": "Küche, Haushalt & Garten",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-954624-0114065976-9hyiGNeO-medium.jpg",
+      "url": "https://shop.billa.at/produkte/febreze-3volution-duftstecker-lenor-aprilfrisch-nachfueller-00954624",
+      "p": "3xfd"
+    }
+  ]
+}

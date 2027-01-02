@@ -1,0 +1,73 @@
+{
+  "v": 1,
+  "date": "2027-01-08",
+  "checked": "2027-01-02T01:10:07.850Z",
+  "classic": {
+    "sku": "00-875888",
+    "name": "Clever Schmelzkäse Eckerl",
+    "brand": "CLEVER",
+    "size": "400 g",
+    "pack": "Karton",
+    "cat": "Kühlwaren",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-875888-0127345731-IcIe6aXD-medium.jpg",
+    "url": "https://shop.billa.at/produkte/clever-schmelzkaese-eckerl-00875888",
+    "p": "irk2"
+  },
+  "kassa": [
+    {
+      "sku": "00-437696",
+      "name": "Seeberger Pflaumen entsteint",
+      "brand": "Seeberger",
+      "size": "500 g",
+      "pack": "Packung",
+      "cat": "Obst & Gemüse",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-437696-1176395196-rwU9Ps27-medium.jpg",
+      "url": "https://shop.billa.at/produkte/seeberger-pflaumen-entsteint-00437696",
+      "p": "acg9"
+    },
+    {
+      "sku": "00-737268",
+      "name": "Vegavita Pflanzliches Geliermittel",
+      "brand": "Vegavita",
+      "size": "18 g",
+      "pack": "Beutel",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-737268-0956970539-rPQ6rahC-medium.jpg",
+      "url": "https://shop.billa.at/produkte/vegavita-pflanzliches-geliermittel-00737268",
+      "p": "ek2l"
+    },
+    {
+      "sku": "00-568222",
+      "name": "Die Grillerei Grill- & Bratkäse Classic",
+      "brand": "Die Grillerei",
+      "size": "250 g",
+      "pack": "Packung",
+      "cat": "Kühlwaren",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-568222-1746825342-J4lSImvV-medium.jpg",
+      "url": "https://shop.billa.at/produkte/die-grillerei-grill-und-bratkaese-classic-00568222",
+      "p": "8ozr"
+    },
+    {
+      "sku": "00-809883",
+      "name": "Teekanne Kräutergarten Gartensalbei",
+      "brand": "Teekanne",
+      "size": "20",
+      "pack": "Packung",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-809883-834726569-zkmWgS-G-medium.jpg",
+      "url": "https://shop.billa.at/produkte/teekanne-kraeutergarten-gartensalbei-00809883",
+      "p": "dicw"
+    },
+    {
+      "sku": "00-28824",
+      "name": "Berger Zwergerl Strutzen",
+      "brand": "Berger",
+      "size": "450 g",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-28824-0254613295-uNyl2Tdr-medium.jpg",
+      "url": "https://shop.billa.at/produkte/berger-zwergerl-strutzen-0028824",
+      "p": "kfer"
+    }
+  ]
+}

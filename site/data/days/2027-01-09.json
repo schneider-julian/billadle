@@ -1,0 +1,74 @@
+{
+  "v": 1,
+  "date": "2027-01-09",
+  "checked": "2027-01-02T01:10:07.850Z",
+  "classic": {
+    "sku": "00-308690",
+    "name": "Averna Amaro Siciliano",
+    "brand": "Averna",
+    "size": "0,7 l",
+    "pack": "Flasche",
+    "cat": "Getränke",
+    "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-308690-0159233158-j_pH3JPZ-medium.jpg",
+    "url": "https://shop.billa.at/produkte/averna-amaro-siciliano-00308690",
+    "p": "eagf"
+  },
+  "kassa": [
+    {
+      "sku": "00-861342",
+      "name": "Ja! Natürlich Leinsaat",
+      "brand": "Ja! Natürlich",
+      "size": "300 g",
+      "pack": "Packung",
+      "cat": "Vorratsschrank",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-861342-0147897048--QLu4Ujl-medium.jpg",
+      "url": "https://shop.billa.at/produkte/ja-natuerlich-leinsaat-00861342",
+      "p": "95z9"
+    },
+    {
+      "sku": "00-870263",
+      "name": "LEKKA Kochschinken",
+      "brand": "LEKKA",
+      "size": "70 g",
+      "pack": "Packung",
+      "cat": "Fleisch, Wurst & Fisch",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-870263-0165107762-SVN0iNSY-medium.jpg",
+      "url": "https://shop.billa.at/produkte/lekka-kochschinken-00870263",
+      "p": "f39v"
+    },
+    {
+      "sku": "00-401748",
+      "name": "Knorr Basis für Geschnetzeltes 'Züricher Art'",
+      "brand": "Knorr",
+      "size": "39 g",
+      "pack": "Beutel",
+      "cat": "Schnelle Küche",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-401748-0181788917-2WVUMUaR-medium.jpg",
+      "url": "https://shop.billa.at/produkte/knorr-basis-fuer-geschnetzeltes-zuericher-art-00401748",
+      "p": "dwrn"
+    },
+    {
+      "sku": "00-8095",
+      "name": "Waldquelle Mineralwasser spritzig",
+      "brand": "Waldquelle",
+      "size": "1 l",
+      "pack": "Flasche",
+      "cat": "Getränke",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-8095-766329964-CTMRcN6V-medium.jpg",
+      "url": "https://shop.billa.at/produkte/waldquelle-mineralwasser-spritzig-008095",
+      "pfand": 29,
+      "p": "cv0t"
+    },
+    {
+      "sku": "00-891790",
+      "name": "Punschkrapfen 2er",
+      "brand": "",
+      "size": "2 Stk.",
+      "pack": "Stück",
+      "cat": "Brot & Gebäck",
+      "img": "https://images.cdn.europe-west1.gcp.commercetools.com/723b2575-66c7-4d92-ae49-82bf1d168d26/00-891790-0126288322-U9Ni4i6e-medium.jpg",
+      "url": "https://shop.billa.at/produkte/punschkrapfen-2er-00891790",
+      "p": "b013"
+    }
+  ]
+}
